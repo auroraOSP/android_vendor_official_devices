@@ -1,21 +1,21 @@
 [
   {
-    "date": "2026-11-25",
-    "datetime": 1795644670,
+    "date": "2026-12-01",
+    "datetime": 1796127965,
     "device": "mustang",
     "files": [
       {
-        "date": "2026-11-25",
-        "datetime": 1795644670,
-        "filename": "auroraOS-1.1-20261125-OFFICIAL-GMS-mustang.zip",
-        "md5": "275f51a198818d1408375f2264111cf0",
+        "date": "2026-12-01",
+        "datetime": 1796127965,
+        "filename": "auroraOS-1.1-20261201-OFFICIAL-GMS-mustang.zip",
+        "md5": "628ec52484b485181b79f55ec8a60755",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4832:235657,payload.bin:4832:3882888847,payload_properties.txt:3882893737:156,apex_info.pb:2058:1814,care_map.pb:3919:866,metadata:69:672,metadata.pb:809:1201",
-        "sha256": "9493ea6e0e36e1dd379220a6c38625c6f57cbea9a4e0aec3336bec73532faf7a",
-        "size": 3882897053,
+        "ota_property_files": "payload_metadata.bin:4832:236169,payload.bin:4832:3890272215,payload_properties.txt:3890277105:156,apex_info.pb:2058:1814,care_map.pb:3919:866,metadata:69:672,metadata.pb:809:1201",
+        "sha256": "38d51d6b5de5b4c73f670f917e8fe0ac0f7faf788b7269cbc6ecc252fd78e4c6",
+        "size": 3890280421,
         "type": "package",
-        "url": "https://dl.auroraosp.fyi/mustang/auroraOS-1.1-20261125-OFFICIAL-GMS-mustang.zip"
+        "url": "https://dl.auroraosp.fyi/mustang/auroraOS-1.1-20261201-OFFICIAL-GMS-mustang.zip"
       }
     ],
     "is_incremental": false,
