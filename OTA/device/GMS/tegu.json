@@ -1,21 +1,21 @@
 [
   {
-    "date": "2026-11-25",
-    "datetime": 1795607543,
+    "date": "2026-12-01",
+    "datetime": 1796117657,
     "device": "tegu",
     "files": [
       {
-        "date": "2026-11-25",
-        "datetime": 1795607543,
-        "filename": "auroraOS-1.1-20261125-OFFICIAL-GMS-tegu.zip",
-        "md5": "04619ff86c4742ea2b61a910624bd7e8",
+        "date": "2026-12-01",
+        "datetime": 1796117657,
+        "filename": "auroraOS-1.1-20261201-OFFICIAL-GMS-tegu.zip",
+        "md5": "a3d02370d41fa15ed3786fb81d8d10a9",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4696:228101,payload.bin:4696:3752160762,payload_properties.txt:3752165516:156,apex_info.pb:1992:1774,care_map.pb:3813:836,metadata:69:663,metadata.pb:800:1144",
-        "sha256": "8e8c2ad6601c9095dd1247dd0a293d8cd9720b1bbfb2fba0a43bae41ee920b81",
-        "size": 3752168832,
+        "ota_property_files": "payload_metadata.bin:4712:228651,payload.bin:4712:3759815961,payload_properties.txt:3759820731:156,apex_info.pb:1992:1774,care_map.pb:3813:852,metadata:69:663,metadata.pb:800:1144",
+        "sha256": "44d756001496019fd5682e4bac3af3803a0c17773827b1f82d0188a43b512f4e",
+        "size": 3759824047,
         "type": "package",
-        "url": "https://dl.auroraosp.fyi/tegu/auroraOS-1.1-20261125-OFFICIAL-GMS-tegu.zip"
+        "url": "https://dl.auroraosp.fyi/tegu/auroraOS-1.1-20261201-OFFICIAL-GMS-tegu.zip"
       }
     ],
     "is_incremental": false,

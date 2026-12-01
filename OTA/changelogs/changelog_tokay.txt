@@ -1,4 +1,53 @@
 AuroraOS v1.1
+Build Date : 01/12/2026
+Source Changes
+- flashables: GoogleDialer: replace Dialer and GoogleDialerBridge, sideload-ready
+- flashables: GoogleDialer: drop a /data copy of GoogleDialerBridge
+- modules: Select the Google prebuilt APEXes by their prebuilt_ names
+- apexd: Make sure APEX dm nodes are labeled apex_dm_device
+- apexd: Allow relabeling dm_device nodes to apex_dm_device
+- SystemUI: Allow skipping the SIM PIN screen
+- trickystore: fix GENERATE attestation to match genuine KeyMint on broken-TEE devices
+- Twelve: Rework the UI to the Expressive design
+- Twelve: Back up music to storage services
+- themes: Crop the status bar icon art to the stock icon size
+- SystemUI: Align custom status bar icons with the stock ones
+- Backgrounds: Add eight colored auroraOS wallpapers
+- Launcher3: Home screen only: app pages and a floating search pill
+- Launcher3: Home screen only: close the gap of a removed app, fix the pill
+- envsetup: Limit high memory build jobs to 3
+- Backgrounds: Store the auroraOS wallpapers as lossless WebP
+- Settings: Enable developer options from the Android version build number
+- Launcher3: Serve home screen styled icons for splash screens
+- WMShell: Show the home screen's themed icon on splash screens
+- SystemUI: Make the live updates island a configurable capsule
+- AuroraHub: Add the live updates capsule page
+- SystemUI: Shrink tall lock screen clocks for notifications
+- SystemUI: Fill notification rows in while dozing
+- SystemUI: Add a liquid island style to the live updates capsule
+- AuroraHub: Add the liquid island style to the capsule settings
+- Twelve: Fix a crash when leaving the library right after a page change
+- Launcher3: Redraw glass icons when the system palette changes
+- Launcher3: Use a medium glass glyph tone when theme and wallpaper clash
+- SystemUI: Fix the live updates capsule's cards and settings
+- AuroraHub: Line up the capsule page's rows
+- Launcher3: Let the wallpaper scroll with depth effect on a separate lock wallpaper
+- SystemUI: Keep glass notifications readable on any wallpaper
+- SystemUI: Keep glass heads-ups and section headers readable
+- WallpaperEffects: Cut out the depth subject and nothing around it
+- WallpaperEffects: Cut the depth subject out of folded backgrounds
+- WallpaperEffects: Find a subject that stands out when the models can't
+- Dialer: Show Telegram calls in the call history
+- NMS: Let the Dialer log Telegram's calls
+- Dialer: Name the number the phone call action of Telegram calls dials
+- Camelot: Add text editing with OCR and Google Fonts
+- ContactsProvider: Link Telegram contacts by phone number
+- Dialer: Call back in the app a call was made in
+- Launcher3: Use dark text and status bar icons on mostly bright wallpapers
+- Launcher3: Let home screen labels follow the wallpaper again
+- Launcher3: Keep glass dock icons readable where theme and wallpaper clash
+- Settings: Draw the Liquid Glass wallpaper in our own window
+
 Build Date : 25/11/2026
 Source Changes
 - init: Spoof encrytion prop as encrypted
