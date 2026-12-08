@@ -1,21 +1,21 @@
 [
   {
-    "date": "2026-12-01",
-    "datetime": 1796112694,
+    "date": "2026-12-08",
+    "datetime": 1796707545,
     "device": "komodo",
     "files": [
       {
-        "date": "2026-12-01",
-        "datetime": 1796112694,
-        "filename": "auroraOS-1.1-20261201-OFFICIAL-GMS-komodo.zip",
-        "md5": "8317ca6af0f284be31399018914ac2de",
+        "date": "2026-12-08",
+        "datetime": 1796707545,
+        "filename": "auroraOS-1.1-20261208-OFFICIAL-GMS-komodo.zip",
+        "md5": "226ec864423f713d5725f75a30c095a0",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4776:242142,payload.bin:4776:3953318274,payload_properties.txt:3953323108:156,apex_info.pb:2036:1774,care_map.pb:3857:872,metadata:69:669,metadata.pb:806:1182",
-        "sha256": "780155b07cc625e25fc6a2e970ea1f0985456b120ff0c85c1fe53d5694c886a2",
-        "size": 3953326424,
+        "ota_property_files": "payload_metadata.bin:4776:244422,payload.bin:4776:3979500167,payload_properties.txt:3979505001:156,apex_info.pb:2036:1774,care_map.pb:3857:872,metadata:69:669,metadata.pb:806:1182",
+        "sha256": "d53dbd331c43f4dfa4afbb594d2a764cc9424fe2b07cf74a0eebaa66a9e86295",
+        "size": 3979508317,
         "type": "package",
-        "url": "https://dl.auroraosp.fyi/komodo/auroraOS-1.1-20261201-OFFICIAL-GMS-komodo.zip"
+        "url": "https://dl.auroraosp.fyi/komodo/auroraOS-1.1-20261208-OFFICIAL-GMS-komodo.zip"
       }
     ],
     "is_incremental": false,

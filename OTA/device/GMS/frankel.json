@@ -1,21 +1,21 @@
 [
   {
-    "date": "2026-12-01",
-    "datetime": 1796123331,
+    "date": "2026-12-08",
+    "datetime": 1796721485,
     "device": "frankel",
     "files": [
       {
-        "date": "2026-12-01",
-        "datetime": 1796123331,
-        "filename": "auroraOS-1.1-20261201-OFFICIAL-GMS-frankel.zip",
-        "md5": "6569a01e69837abe2b198152a1a80407",
+        "date": "2026-12-08",
+        "datetime": 1796721485,
+        "filename": "auroraOS-1.1-20261208-OFFICIAL-GMS-frankel.zip",
+        "md5": "2557124c789a626938b3fc1740570001",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4792:236460,payload.bin:4792:3886187196,payload_properties.txt:3886192046:156,apex_info.pb:2058:1774,care_map.pb:3879:866,metadata:69:672,metadata.pb:809:1201",
-        "sha256": "fadb4870232e5a2a2ef6aa7c7c4c06824c6b0a04cb2da1d5ec0fca4f836e786c",
-        "size": 3886195362,
+        "ota_property_files": "payload_metadata.bin:4792:238796,payload.bin:4792:3910967452,payload_properties.txt:3910972302:156,apex_info.pb:2058:1774,care_map.pb:3879:866,metadata:69:672,metadata.pb:809:1201",
+        "sha256": "c4bb906f19046f26b1fe9a4cec8cdd466ffa254089f9549d4a4ba5d9e98e7962",
+        "size": 3910975618,
         "type": "package",
-        "url": "https://dl.auroraosp.fyi/frankel/auroraOS-1.1-20261201-OFFICIAL-GMS-frankel.zip"
+        "url": "https://dl.auroraosp.fyi/frankel/auroraOS-1.1-20261208-OFFICIAL-GMS-frankel.zip"
       }
     ],
     "is_incremental": false,

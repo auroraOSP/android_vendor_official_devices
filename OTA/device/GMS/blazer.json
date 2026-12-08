@@ -1,21 +1,21 @@
 [
   {
-    "date": "2026-12-01",
-    "datetime": 1796125656,
+    "date": "2026-12-08",
+    "datetime": 1796719183,
     "device": "blazer",
     "files": [
       {
-        "date": "2026-12-01",
-        "datetime": 1796125656,
-        "filename": "auroraOS-1.1-20261201-OFFICIAL-GMS-blazer.zip",
-        "md5": "32a6c377e5f12a984ef96fa85c942a96",
+        "date": "2026-12-08",
+        "datetime": 1796719183,
+        "filename": "auroraOS-1.1-20261208-OFFICIAL-GMS-blazer.zip",
+        "md5": "d2b4458df898d56b80d3ec9c3c4d3ec2",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4800:235983,payload.bin:4800:3884402638,payload_properties.txt:3884407496:156,apex_info.pb:2036:1814,care_map.pb:3897:856,metadata:69:669,metadata.pb:806:1182",
-        "sha256": "ceb4a063bb5b9ca954a1476544560d25f05a119d43678e2dba7123b96578da65",
-        "size": 3884410812,
+        "ota_property_files": "payload_metadata.bin:4800:238326,payload.bin:4800:3909891786,payload_properties.txt:3909896644:156,apex_info.pb:2036:1814,care_map.pb:3897:856,metadata:69:669,metadata.pb:806:1182",
+        "sha256": "f0d9469c983c1d2efa05d9f8a4029fe1639f4e60b3bb6fa5d3682f949524fedb",
+        "size": 3909899960,
         "type": "package",
-        "url": "https://dl.auroraosp.fyi/blazer/auroraOS-1.1-20261201-OFFICIAL-GMS-blazer.zip"
+        "url": "https://dl.auroraosp.fyi/blazer/auroraOS-1.1-20261208-OFFICIAL-GMS-blazer.zip"
       }
     ],
     "is_incremental": false,

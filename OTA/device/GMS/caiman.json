@@ -1,21 +1,21 @@
 [
   {
-    "date": "2026-12-01",
-    "datetime": 1796110410,
+    "date": "2026-12-08",
+    "datetime": 1796705499,
     "device": "caiman",
     "files": [
       {
-        "date": "2026-12-01",
-        "datetime": 1796110410,
-        "filename": "auroraOS-1.1-20261201-OFFICIAL-GMS-caiman.zip",
-        "md5": "c5ff16a985a8a369a5562dfccfab0550",
+        "date": "2026-12-08",
+        "datetime": 1796705499,
+        "filename": "auroraOS-1.1-20261208-OFFICIAL-GMS-caiman.zip",
+        "md5": "f68044a33a7ca6e0b8364c9683150343",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4776:242027,payload.bin:4776:3948687989,payload_properties.txt:3948692823:156,apex_info.pb:2036:1774,care_map.pb:3857:872,metadata:69:669,metadata.pb:806:1182",
-        "sha256": "9dfcd7134bb1a030d1c215f66b1e918051f0cad7d6891c23e4ad1b20850ba223",
-        "size": 3948696139,
+        "ota_property_files": "payload_metadata.bin:4776:244304,payload.bin:4776:3973593186,payload_properties.txt:3973598020:156,apex_info.pb:2036:1774,care_map.pb:3857:872,metadata:69:669,metadata.pb:806:1182",
+        "sha256": "17032b4ffe1d1196b7d4cb47613a89bafc5027c36bd591f72f10d059ea8f6938",
+        "size": 3973601336,
         "type": "package",
-        "url": "https://dl.auroraosp.fyi/caiman/auroraOS-1.1-20261201-OFFICIAL-GMS-caiman.zip"
+        "url": "https://dl.auroraosp.fyi/caiman/auroraOS-1.1-20261208-OFFICIAL-GMS-caiman.zip"
       }
     ],
     "is_incremental": false,

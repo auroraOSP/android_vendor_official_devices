@@ -1,21 +1,21 @@
 [
   {
-    "date": "2026-12-01",
-    "datetime": 1796115024,
+    "date": "2026-12-08",
+    "datetime": 1796709898,
     "device": "tokay",
     "files": [
       {
-        "date": "2026-12-01",
-        "datetime": 1796115024,
-        "filename": "auroraOS-1.1-20261201-OFFICIAL-GMS-tokay.zip",
-        "md5": "9a7d4ee28cf7b8322f5e7df2785beb6c",
+        "date": "2026-12-08",
+        "datetime": 1796709898,
+        "filename": "auroraOS-1.1-20261208-OFFICIAL-GMS-tokay.zip",
+        "md5": "33ae201dcb430058aa3dd18610b5daf1",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4744:241623,payload.bin:4744:3940360831,payload_properties.txt:3940365633:156,apex_info.pb:2014:1774,care_map.pb:3835:862,metadata:69:666,metadata.pb:803:1163",
-        "sha256": "0a17117235e039f22f673c2092b9a597e85aae7365c38a5d404ae75fe703fa36",
-        "size": 3940368949,
+        "ota_property_files": "payload_metadata.bin:4744:243902,payload.bin:4744:3967869612,payload_properties.txt:3967874414:156,apex_info.pb:2014:1774,care_map.pb:3835:862,metadata:69:666,metadata.pb:803:1163",
+        "sha256": "ff66a3cf4ffb6e79a4e33d924106ca224ded664caa7ceb878cf8c9c6195a952b",
+        "size": 3967877730,
         "type": "package",
-        "url": "https://dl.auroraosp.fyi/tokay/auroraOS-1.1-20261201-OFFICIAL-GMS-tokay.zip"
+        "url": "https://dl.auroraosp.fyi/tokay/auroraOS-1.1-20261208-OFFICIAL-GMS-tokay.zip"
       }
     ],
     "is_incremental": false,
