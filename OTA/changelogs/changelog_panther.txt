@@ -1,4 +1,299 @@
 AuroraOS v1.1
+Build Date : 08/12/2026
+Source Changes
+- recovery: Increase required memory for installer when caching sideload
+- Fix RollbackManager vulnerability letting INSTALL_PACKAGES holders commit Mainline rollbacks
+- bootanimation: honor WM layer-stack-space override
+- www: Add docker compose file
+- www: Replace logo.webp with proper favicons
+- www: Use pipe operator for page title
+- www: Remove unused disqus
+- gsid: Fix stale-state check and validate slot in enableGsi
+- Fix Bluetooth pairing consent bypass in NFC handover
+- RESTRICT AUTOMERGE Restrict OEM metadata access in SQL query clauses
+- Fix touch occlusion bypass via closed input channels
+- Prevent IWindow binder leakage and enforce caller UIDs
+- gsid: Check installer is active before closing install
+- gs201: Strip overlays, we handle these in vendor/gms
+- gsid: Reject multi-component DSU slot names in openInstall and EnableGsi
+- RollbackManager: clamp rollbackLifetimeMillis to max 365 days
+- dump: fix timestamp output
+- fix audio product strategies cache preventing retry on failure
+- Fix RollbackPackageHealthObserver tests for strict fallback gating
+- Ensure stale successful face auth cannot bypass SLD
+- manifest: Track vendor/st/opensource/keymaster
+- Complete fix for StackOverflowError in SatelliteEntitlementController
+- libexfat: add I/O statistics data collection support
+- MPEG4Extractor: Fix sample size boundary check in fragmentedRead
+- Fix OOB read in C2SoftApvDec due to mismatched frame dimensions
+- libexfat: remove use of sscanf()
+- treewide: run internal library tests in "make check"
+- mkfs: set MAP_NORESERVE to force overcommit in exfat_map_blankmem()
+- Github Actions: cache util-linux tarball
+- exfat2img, treewide: do not clobber stdout
+- mkfs, fsck: refactor getopt_long() return values
+- treewide: fix factual errors and reduce column length of usage message
+- libexfat: refactor exfat_bad_char()
+- libexfat: add exfat_secerase_blocks() and exfat_zeroout_blocks()
+- libexfat: add exfat_trace()
+- mkfs: use BLKZEROOUT for disk zeroing out
+- mkfs: issue POSIX_FADV_NOREUSE before zeroing out
+- java: Run local r8 in highmem_pool
+- libexfat, fsck: add volume flags definitions
+- Prevent OOB write and OOB read in NFCEE discovery request
+- mkfs: set perc_in_use to 0xFF
+- Fix zero-click silent suppression vulnerability in ETWS Primary messages
+- pages: libvirt-qemu: Use other Intel sound cards since `lineage-24.0` branch
+- Reland "Block PCC processes from publishing MediaSession2 and token retrieval"
+- libperfmgr: sepolicy: Drop pixelstats service rule
+- Restrict Wi-Fi Aware multi-peer network access to active NDP UIDs
+- Disallow static shared library with different declaring package name
+- recovery_ui: Count item spacing when fitting menu items
+- devices: Add Samsung Galaxy S23 Ultra
+- fsck: validate boot-sector shift values before use
+- tests: add cluster-count overflow image
+- fsck: prevent overflows from invalid clu_count and vol_length
+- devices: Import the Daylight DC-1 | 24.0
+- LineageSettingsProvider: Notify key URI on delete
+- Add mainline keycodes to SHIELD Controller 2017 keylayout
+- SystemUI: Make the brightness slider follow the shade display
+- SystemUI: Pass the context to the brightness repository test
+- wiki: Add odin2mini back
+- recovery: Only mark touch as calibrated when valid bounds are read
+- LineageParts: Only accept NFC profile switches from the NFC stack
+- build-webview: Update default webview to 157.0.8103.78
+- Update Chromium Webview to 157.0.8103.78
+- libexfat: avoid DIV_ROUND_UP overflow
+- Update Chromium Webview arm to 157.0.8103.78
+- Update Chromium Webview arm64 to 157.0.8103.78
+- Update Chromium Webview x86 to 157.0.8103.78
+- Update Chromium Webview x86_64 to 157.0.8103.78
+- SystemUI: Add haptic feedback to the auto brightness button
+- libexfat, fsck: exit() upon I/O error during fsck
+- exfat2img: refactor restore_from_stdin()
+- fsck: fix missing line ending in error messages
+- fsck: do not print version if run with -p or -a
+- fsck: add test script for EIO handling
+- tests: add suite0000-dump-arch for CPU arch info
+- Github Actions: bump to Ubuntu 26.04 runner
+- lineage-sdk: Enforce live display permission for setPictureAdjustment
+- Fix subspecies FD registry after library cleanup
+- www: Replace slash division with math.div
+- www: Use module functions instead of global built-ins
+- www: Use modern CSS syntax for if()
+- www: Migrate Sass @import to @use
+- www: Upgrade to Ruby 4
+- sdk: ConnectionSettings: Only enable data on default subscription
+- wiki: rhodep: Update variants
+- libutils: Provide String8::toUpper()
+- libutils: Provide PropertyMap
+- libutils: Provide legacy PropertyMap API
+- manifest: Forks for 2026-12 ASB
+- Launcher3: Add ability to use SecondaryDisplayLauncher as AppDrawer-only
+- extract-utils: add firmware extraction skip option
+- LocalDisplayAdapter: Don't force own content on external displays
+- Canvas: Use theme colors for the top app bar content
+- Canvas: Add a browsable history
+- Canvas: Add mirroring to the rotation screen
+- TvSettings: Add advanced restart options
+- MatroskaExtractor: Support AC3, E-AC3 and DTS
+- MPEG4Extractor: Recognize DTS in mp4a entries
+- ATSParser: Accept the Blu-ray DTS stream types
+- wiki: Add myself as maintainer to a fleet of devices
+- exfatprogs: release 1.4.4 version
+- README.md: update build prerequisite packages
+- lib: make exfat_parse_guid() library function
+- mkfs: add -i/--volume-serial, --disk-guid and --part-guid options
+- mkfs: set disk signature of protective MBR to zero
+- CI: add mkfs entropy test
+- CI: generate images in deterministic manner to reduce runtime
+- CI: remove stress test
+- lib: check the name length in filter_lookup_file()
+- docs: Add manpage escapes with & as dummy character
+- treewide: add missing newline characters
+- lib: add unaligned memory access test
+- lib: relocate crc.c from mkfs to lib
+- lib: rename and export crc32 functions
+- lib: add CRC32 tests
+- fsck: use CRC32 and tsearch() for duplicate filename detection
+- Canvas: Add saturation, warmth and tint adjustments
+- Canvas: Add more filter presets
+- wiki: Promote garnet and peridot to 24.0
+- manifest: Track hardware/qcom-caf/sm8850/audio/mcs
+- Canvas: Drop unused functions
+- Updated to 14-Nov-2026 18:02 UTC
+- Updated lineage-minimal to 14-Nov-2026 18:02 UTC
+- Twelve: Ignore media button events unless we have a resumption playlist
+- Settings: Show screen resolution preference when more than 2 resolutions are available
+- treewide: restore version output to stdout
+- Aperture: Don't update the gallery button while recording a video
+- Updated to 15-Nov-2026 18:02 UTC
+- build-webview: Update default webview to 158.0.8127.92
+- Update Chromium Webview to 158.0.8127.92
+- wiki: Promote waffle to 24.0
+- DisplayManagerService: Don't defer unknown displays' transaction
+- Updated to 17-Nov-2026 00:02 UTC
+- Update Chromium Webview arm to 158.0.8127.92
+- Update Chromium Webview arm64 to 158.0.8127.92
+- Update Chromium Webview x86 to 158.0.8127.92
+- Update Chromium Webview x86_64 to 158.0.8127.92
+- wiki: Promote r8q to 24.0
+- wiki: Promote caihong to 24.0
+- gs201: Exclude GazeOverlay (Face Unlock) for tablets
+- libexfat: validate boot sector size bits before shifting
+- common: Label ro.bootanim.set_orientation_logical_0
+- wiki: Promote bale to 24.0
+- DisplayRotation: Honor config_allowAllRotations
+- TvSettings: Add shortcut buttons settings
+- Launcher3: Use home screen label style in app drawer only mode
+- SystemUI: Propagate IME state to connected display taskbars
+- exfatprogs: release 1.4.5 version
+- SystemUI: Auto-hide transient taskbars on connected displays
+- wiki: Remove IMS quirk from Galaxy S23 series
+- sdk: Add Android TV shortcut key actions
+- Contacts: Hide second "Device" account
+- Contacts: Don't draw below ActionBar
+- Updated to 19-Nov-2026 00:02 UTC
+- ims-ext-common: Fix AIOOBE in QtiVideoCallDataUsage#toString
+- ims-ext-common: Handle the C-IWLAN pair of Motorola data usage
+- Import the Zinwa P26 | 24.0
+- libcomparetf2: Add the remaining long double comparisons
+- compat: Add libssl-v33
+- SetupWizard: Request expressive style from launched activities
+- Settings: Use SUW preference adapter for pattern size picker
+- DisplayManagerService: Route follower brightness to the lead display
+- Import the mystic attestation cert processor
+- libexfat, mkfs: Fix android build
+- wiki: sif: Set userspace architecture to arm
+- wiki: Add Redmi 13C/13C NFC/POCO C65 (gale)
+- extract_utils: support `OVERRIDES` for bin/lib targets
+- Launcher3: Use workspace label style for empty search in app drawer
+- Aperture: Ignore camera errors while not resumed
+- compat: Unbreak x86_64 build
+- config: Add OplusMemc
+- MediaCodecBuffer: Allow setRange on null-backed buffers
+- DrmHalHidl: Implement requiresSecureDecoder fallback for HIDL < 1.4
+- wiki: Promote lexus to 24.0
+- Reload brightness setting when display device changes
+- wiki: Bump infiniti FW req to A17
+- wiki: Bump fairlady FW req to A17
+- wiki: Bump iceland FW req to A17
+- Updated to 25-Nov-2026 00:02 UTC
+- extract_utils: decode AndroidManifest.xml when patching apktool.yml
+- Don't let a collapsed notification shade keep controlling system bars
+- Updated to 25-Nov-2026 18:02 UTC
+- wiki: Add Xiaomi 12T (plato)
+- car: rro: CarServiceOverlay: Target the overlayable
+- Launcher3: Hide SecondaryDisplayLauncher behind recents window
+- devices: Add Amazon Fire HD 10 (2023) | 24.0
+- devices: Add Amazon Fire HD 8 / HD 8 Plus (12th Gen) | 24.0
+- Updated to 26-Nov-2026 00:02 UTC
+- Launcher3: Show system bars in recents in app drawer only mode
+- Updated to 26-Nov-2026 18:02 UTC
+- wiki: devices: umi: Promote to `lineage-24.0` branch
+- Updated to 27-Nov-2026 00:02 UTC
+- DisplayRotation: Honor config_allowAllRotations the right way
+- Updated to 28-Nov-2026 18:02 UTC
+- devices: ellis: Add R0rt1z2 as co-maintainer
+- light: Add tm2-touchkey to the list of button LED devices
+- TvSettings: Show more information about Bluetooth devices
+- wiki: Promote avicii to 24.0
+- wiki: Remove IMS quirk from Galaxy S20 FE (Snapdragon)
+- wiki: Promote thyme to 24.0
+- fsgen: Don't glob for Make-built dtbo images
+- wiki: Add Motorola Edge 70 / Moto X70 Air (roadstr)
+- manifest: Fork system/zygote
+- Updated to 30-Nov-2026 18:02 UTC
+- Updated lineage-minimal to 30-Nov-2026 18:03 UTC
+- Updated lineage-minimal to 01-Dec-2026 00:03 UTC
+- wiki: Promote vayu to 23.2
+- Updated to 01-Dec-2026 12:02 UTC
+- goldfish: Use major API level in source.properties
+- Updated to 01-Dec-2026 18:02 UTC
+- Dialer: Make shortcuts work
+- Updated to 02-Dec-2026 00:03 UTC
+- Updated aosp-minimal to 02-Dec-2026 00:04 UTC
+- flashables: GoogleDialer: never flip vbmeta verity flags
+- gms: Ship Google Dialer next to our Dialer
+- recovery: Ask for the phone app after a full package on GMS builds
+- sepolicy: Label the phone app choice in /metadata/aurora
+- pm: Scan only the chosen phone app on GMS builds
+- AuroraHub: Add the phone app choice to Essentials
+- config: Create /metadata/aurora for the phone app choice
+- SystemUI: Dark lock screen status bar on light wallpapers
+- RemoteProvisioningService: defer rkpd binds while the system user is unlocking
+- wlan: bcm43455c0_ag: Use regrev 0 for every country
+- SystemUI: Draw the capsule's media card as MT Capsule's player
+- AuroraHub: Add the capsule's media player page
+- AuroraHub: Size the media player page like MT Capsule's
+- TvSettings: Fix the "Use for TV audio" switch
+- wiki: Fix beast kernel source code link
+- SystemUI: Draw the capsule's flashlight, progress, timer and call cards as MT Capsule's
+- SystemUI: Add MT Capsule's volume and charging cards to the capsule
+- AuroraHub: Add MT Capsule's dynamic cards pages
+- TvSettings: Don't show "null disconnected" when forgetting a device
+- SystemUI: Add MT Capsule's Mini Capsule events to the capsule
+- AuroraHub: Add MT Capsule's Mini Capsule events pages
+- SystemUI: Show picked apps' notifications as MT Capsule's message card
+- AuroraHub: Add MT Capsule's App notifications page
+- SystemUI: Add MT Capsule's gesture actions and cards to the capsule
+- AuroraHub: Add MT Capsule's Gestures & cards pages
+- charter: Move from GitLab Issues to GitHub Issues
+- Updated lineage-minimal to 02-Dec-2026 18:03 UTC
+- SystemUI: Colour the Now bar's lock screen message for the wallpaper
+- SystemUI: Fix the capsule's MT cards after testing them on device
+- AuroraHub: Match the capsule pages to the device fixes
+- pm: Make the chosen phone app the default dialer
+- Launcher3: Move dialer icons to the chosen phone app
+- overlay: Update default wallpapers
+- manifest: Drop unchanged Pixel kernel forks from aurora.xml
+- java: Drop duplicate Pool field in r8 rule
+- trickystore: fix Kotak811 Appdome block via framework-hook attestation target
+- adblock: never DNS-filter banking apps whose RASP flags sinkholes as MITM
+- SF: Hold mStateLock when recreating displays under the mode-transition lock
+- SystemUI: Narrow the music capsule and scroll its title past the camera
+- AuroraHub: restart affected apps on TrickyStore/PIF changes
+- SystemUI: Add HyperOS pull-down spread for the separate shade
+- AuroraHub: Add HyperOS pull-down animation for the separate shade
+- SystemUI: Enable long-press to customize lock screen
+- SystemUI: Open the lock screen customize pill where it was held
+- SystemUI: Lock for real when tapping to sleep
+- Settings: Liquid Glass follows the wallpaper for light or dark
+- aurora_compose: let apps restyle preference row surfaces
+- AuroraHub: Liquid Glass when Settings uses the Liquid Glass style
+- Settings: fix Dark theme switches under Liquid Glass
+- Wi-Fi QR: match stock's material shape code
+- Quick Tap: run actions on their executor, as stock
+- Display: hide Lineage's touch sensitivity when stock's is shown
+- USB preferences: bring back the USB header, as stock
+- overlay: offer the lock screen wallpaper on always-on display
+- overlay: Route ASI PCC settings writes through Astrea
+- SystemUI: OEM unlock transitions
+- AuroraHub: unlock animation pickers
+- Launcher3: home's half of the OEM unlock transitions
+- SystemUI: unlock transitions: ColorOS stock timings
+- SystemUI: Fade the QS shade's scrolling edges instead of cutting tiles off
+- SystemUI: Keep the dual shade's notifications inside their panel in landscape
+- SystemUI: dump why unlocked screen-off is not controlled
+- SystemUI: Draw the lock screen customize pill in Compose
+- AuroraHub: Lay the capsule's pages out as MT Capsule has them
+- Launcher3: Home screen only: pick the home layout, pages or the arc list
+- aurora: installclean after each device's release upload
+- addons: OEM system sound packs
+- Audio/SystemUI: follow the system sound pack
+- AuroraHub: system sound pack picker
+- Launcher3: arc home: keep the dock hidden after apps, end search cleanly
+- AuroraHub: new customization icon, with a themed layer
+- Launcher3: new Aurora Home icon
+- AuroraHub: customization icon in its themed look, at 86%
+- Launcher3: Aurora Home icon in its themed look, at 86%
+- overlay: Turn on Wi-Fi Display scanning by default
+- MediaRouter: Show available Wi-Fi displays in the cast chooser
+- SystemUI: Liquid glass option for every statusbar clock chip
+- UI features: Liquid glass switch for the clock background chip
+- addons: Don't build the system sound packs for now
+- Updated translations
+
 Build Date : 02/12/2026
 Source Changes
 - flashables: GoogleDialer: replace Dialer and GoogleDialerBridge, sideload-ready
