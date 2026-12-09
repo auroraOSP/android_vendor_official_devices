@@ -1,21 +1,21 @@
 [
   {
-    "date": "2026-11-26",
-    "datetime": 1795692649,
+    "date": "2026-12-09",
+    "datetime": 1796801828,
     "device": "racer",
     "files": [
       {
-        "date": "2026-11-26",
-        "datetime": 1795692649,
-        "filename": "auroraOS-1.1-20261126-OFFICIAL-GMS-racer.zip",
-        "md5": "b3a33515780ead53e6e5b66236a73e41",
+        "date": "2026-12-09",
+        "datetime": 1796801828,
+        "filename": "auroraOS-1.1-20261209-OFFICIAL-GMS-racer.zip",
+        "md5": "4ec95270db2c062ec274c1da642076de",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4498:153097,payload.bin:4498:2562552490,payload_properties.txt:2562557046:156,apex_info.pb:2100:1474,care_map.pb:3621:830,metadata:69:680,metadata.pb:817:1235",
-        "sha256": "8eaf6942ee1267f958050dc505144dbbe50d67a538228d660f7e9771ba5cd6f0",
-        "size": 2562560362,
+        "ota_property_files": "payload_metadata.bin:4498:152238,payload.bin:4498:2546648749,payload_properties.txt:2546653305:156,apex_info.pb:2100:1474,care_map.pb:3621:830,metadata:69:680,metadata.pb:817:1235",
+        "sha256": "559866da0cea936eca6e6125b9e67788f8afb1e59ce5d9425a244b394c1139ef",
+        "size": 2546656621,
         "type": "package",
-        "url": "https://dl.auroraosp.fyi/racer/auroraOS-1.1-20261126-OFFICIAL-GMS-racer.zip"
+        "url": "https://dl.auroraosp.fyi/racer/auroraOS-1.1-20261209-OFFICIAL-GMS-racer.zip"
       }
     ],
     "is_incremental": false,
