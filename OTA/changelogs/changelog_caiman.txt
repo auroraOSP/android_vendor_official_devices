@@ -1,4 +1,1398 @@
+AuroraOS v1.2
+Build Date : 25/12/2026
+Source Changes
+- aurora: Disable clock modernization
+- aurora: V1.2 CP4A
+
 AuroraOS v1.1
+Build Date : 25/12/2026
+Source Changes
+- caimito: Fix black box in the SIM tray animation
+- custom_rom_hide: Fix busy loop when waiting on a hidden property
+
+Build Date : 22/12/2026
+Source Changes
+- envsetup: put OTA scratch space on the disk with the most room
+- liquidglasslib: Setting for the notification center's shortcuts
+- SystemUI: Control center sizing, paging and dialog launch fixes
+- AuroraHub: Switch for the notification center's flashlight and camera
+- Updater: Theme the banner with the system accent color
+- SystemUI: Fix control center sheet dialog launch and exit
+- SystemUI: Refracting iOS Liquid Glass everywhere
+- liquidglasslib: iOS Liquid Glass with real refraction
+- AuroraHub: Refract the page behind Liquid Glass
+- Launcher3: Bend the wallpaper under Liquid Glass icons
+- Settings: Refract the page behind Liquid Glass
+
+Build Date : 21/12/2026
+Source Changes
+- sepolicy: Update ignored policy for CP4A
+- Twelve: back up through cloud apps' document providers
+- SystemUI: Polish control center, glass notifications and dialog launch
+- SystemUI: One glass card per notification group, text by picture luminance
+- SystemUI: Control center pages and in-place edit mode
+- SystemUI: Now bar ongoing cards in the One UI style
+- AppsFilterBase: let hidden ROM apps be seen by apps they reach out to
+- Twelve: don't call a cloud backup done before the app uploads it
+
+Build Date : 20/12/2026
+Source Changes
+- caimito: Update proprietary files to CP4A.261205.008.B2
+- zumapro: Update vintf from CP4A.261205.008.B2
+- caimito: Update properties from CP4A.261205.008.B2
+- zumapro: Update properties from CP4A.261205.008.B2
+- zumapro: Update bootconfig/cmdline from CP4A.261205.008.B2
+- caimito: Update bootconfig from CP4A.261205.008.B2
+- zumapro: Update sepolicy from CP4A.261205.008.B2
+- caimito: Update sepolicy from CP4A.261205.008.B2
+- zumapro: Update overlays from CP4A.261205.008.B2
+- caimito: Update overlays from CP4A.261205.008.B2
+- caiman: Update to CP4A.261205.008.B2
+- caiman: Sync CP4A.261205.008.b2 with our changes
+- Twelve: Use the platform Material instead of bundling our own
+- aurora: keep the OTA tools' scratch space off /tmp
+
+Build Date : 19/12/2026
+Source Changes
+- SystemUI: Fix media sheet, backdrop and lens notification crashes
+
+Build Date : 18/12/2026
+Source Changes
+- Launcher3: Give smartspace RemoteViews cards the workspace's dark text
+- liquidglasslib: Refracting lens and Control Center settings
+- SystemUI: Liquid glass Control Center, notification center and clock
+- ThemePicker: Offer the Glass clock style
+- UI features: Control Center style and glass notification center
+- TrickyStore: restore Conscrypt-usable EC keybox loading
+- PlayIntegrityFix: drop built-in Pixel 6a preset, seed shipped profile
+- AuroraHub: PIF Android-version selector and background refresh
+- aurora: ship default PIF profile and allow keybox/pif artifacts
+- SystemUI: iOS QS style sheets, glass notifications and swap backdrop
+- AuroraHub: Rename the Control Center QS style to iOS
+- AxSandbox: port app isolation + settings spoof from AxionOS
+- AuroraHub: add App Sandbox screen
+- PackageManager: keep listed components enabled against their owner
+- AxSandbox: use @Hide annotation instead of @hide doc tag
+
+Build Date : 17/12/2026
+Source Changes
+- interfaces: Add face-ext, the Face HAL extension used for low light
+- Port CP4A face-auth low light and active illumination
+- interfaces: face-ext: Fix the version 1 hash
+- caimito: Set stock build number override
+- face-auth low light: Implement the versioned AIDL stub methods
+- Revert "Disable useless Keystore features"
+- interfaces: pearl: Add getRememberButtonLabel
+- Port CP4A Screenshot Remember and the energy effects library
+- Remove the dropped Elmyra stack
+- interfaces: Remove elmyra
+- TrickyStore: pass Play Integrity STRONG on Android 16
+- SystemServer: make the keybox post-processor the sole rkp_cert_processor host
+- sepolicy: confine the default keybox, drop the Droidfood cert-processor daemon
+- manifest: drop the DroidfoodAttestationFixer aurora fork
+- aurora: ship a default keybox, drop the Droidfood cert-processor daemon
+
+Build Date : 15/12/2026
+Source Changes
+- aurora: switch cert_processor to the keybox (trickystore) path
+- Launcher3: Fix Pixel Search contacts, Gmail and Photos results
+- gms: Add YourWidget and the Gemini Intelligence feature
+- SystemUI: Keep the clock chip resources through resource shrinking
+- PlayIntegritySpoofService: let a fetched beta/canary print reach DroidGuard
+
+Build Date : 14/12/2026
+Source Changes
+- DownloadProvider: Display download speed in notification
+- Add back in-call vibration features
+- Re-add dialer lookup.
+- DownloadProvider: Add support for manual pause/resume
+- init: Weaken property override security for the init extension
+- Telephony: Add ERI configuration for U.S. Cellular
+- Dialer: disable anti-falsing for call answer screen
+- DocumentsUI: define appcategory
+- Dialer: define app category
+- ContactsProvider: Bring in the new icon
+- DocumentsUI: Bring in the new icon
+- Dialer: Bring in the new icon
+- Telephony: Bring in the new icon
+- Generalize the in-call vibration settings category
+- Add setting to enable Do Not Disturb during calls
+- Control dialer's incoming call proximity sensor check via an overlay
+- Fix unnatural animation while move up "Swipe down to reject"
+- Update external card state based on current app
+- Allow per-call account selection.
+- Re-add call statistics.
+- Re-add call recording.
+- Revert "Remove dialer sounds and vibrations settings fragments and redirect to the system sound settings fragment instead."
+- Telephony: Mark enhanced_4g_lte_mode_title_variant as untranslatable
+- Dialer: AudioModeProvider: use wired route for usb headsets
+- Dialer: Don't prompt to send a message to sensitive numbers
+- Telephony: use Build.VERSION.INCREMENTAL to check for system update
+- Dialer: Hide sensitive numbers from incall screen
+- Dialer: Use system fonts
+- Dialer: allow framework to do dark theming automatically
+- Fix translation of 'contacts' tab title and main menu.
+- Dialer: Use a DayNight launch theme
+- Dialer: CallLogFragment: Move Un-registering call log observer to destroy
+- Dialer: Fix video call simulation
+- init: Set properties to make SafetyNet pass
+- Dialer: handle database downgrade from lineage-17.1
+- Dialer: Remove unused resources
+- init: Add more properties to spoof.
+- Dialer: Notify content observers upon call log entry deletion
+- Dialer: Add a helpline phone book
+- Dialer: use black/white navigation colors
+- Handle key parameter conversion for FBE_ICE tag
+- Dialer: update dark theme colors
+- Dialer: update ripple color
+- Dialer: set statusbar color same as activity background
+- Dialer: improve search bar
+- Dialer: Fix typo in RU translation
+- init: Do not set safety net props for ENG builds
+- Settings: Use font configs instead fonts directly
+- SenseProvider: Allow our face unlock to be used on third-party apps
+- Dialer: Use Material You colors
+- DownloadProvider: Bring in the new icon
+- Dialer: Apply Material you design
+- Dialer: Use dialer_theme_color as accent
+- Telephony: Adapt to S style
+- Dialer: Fix LetterTileDrawable for all languages
+- Dialer: Always use Material You gradient for incall UI
+- Dialer: Improve Material You design
+- Dialer: Use Material You theming for incallui dialpad
+- SystemUI: Statusbar clock background chip [1/2]
+- Dialer: set equal marginTop and Bottom (#16)
+- init: Spoof more props
+- DocumentsUI: add feature for adding shortcuts to launcher
+- proguard.flags: Don't optimize fragment constructors
+- DocumentsUI: add icons for shortcuts
+- Conditionally revert "Block Binder thread until incoming call process completes"
+- Dialer: A little bit of You
+- Add README
+- Dialer: Remove compatibility (1/x)
+- Dialer: Replace pngs with xml drawables [2/x]
+- Dialer: Show New Favorites
+- Dialer: Remove unused Fragments [3/x]
+- Dialer: Don't show the same number twice
+- Dialer: Redesign DisambigDialog
+- Dialer: Remove excluded code [4/x]
+- Dialer: more possible cleanups [6/x]
+- Dialer: Apply rounded edges to all AlertDialogs
+- Dialer: Remove even more dead code [7/x]
+- Dialer: Remove NeededForTesting and VisibleForTesting [9/x]
+- Dialer: Start converting to AndroidX [10/x]
+- Dialer: Collapse manifests and remove duplicate permission [11/x]
+- Dialer: Migrate to AndroidX
+- Dialer: Remove Logger and Spam Module [12/x]
+- Dialer: Remove Bubble [13/x]
+- Dialer: Remove unused Utilities [14/x]
+- Dialer: InCallUI: Show chosen audio text
+- Dialer: Remove remainder of DUO [15/x]
+- Dialer: Remove EnrichedCall [16/x]
+- Dialer: Remove Bindings [17/x]
+- Dialer: Style AudioRouteSelector
+- Dialer: Align contacts tab with Messaging
+- Dialer: Merge ConstantsImpl into Constants [18/x]
+- Dialer: Remove Transcription [8/x]
+- RadioMessagingProxy: Fix sending CDMA IMS SMS
+- Dialer: Remove more unused stuff [19/x]
+- Dialer: Fix NearbyPlaces Lookup
+- Dialer: Only ask for location permissions if required
+- Dialer: Add styling to Location permission dialog
+- Dialer: Remove GoogleForwardLookup
+- Dialer: OpenStreetMap: It knows case-insensitivity now!
+- Dialer: Lookup: Remove Auskunft / PeopleLookup
+- Dialer: Redesign InCallUI
+- Dialer: Introduce asking for default dialer role
+- Dialer: Modify CleanSpec
+- Dialer: Remove some static java libraries
+- Dialer: Lookup: Fix Das Telefonbuch
+- Dialer: Lookup: Remove OpenCnam
+- Dialer: Remove InstallIn annotation [20/x]
+- Dialer: Remove CommandLine [21/x]
+- Dialer: add proper-ish Direct Boot support
+- Dialer: The big one (redesign)
+- Dialer: Provide stub FilteredNumberProvider
+- Dialer: Remove libshortcutbadger
+- Dialer: (Re-)Move more resources
+- Dialer: Remove CallLocation
+- Dialer: Fix in-call vibrations
+- Dialer: Remove the remainder of DialerVariants
+- Dialer: Switch from makefile to blueprint
+- Dialer: Fix SecurityException when receiving a call as secondary user
+- Dialer: Refactor FilteredNumbersUtil
+- Enable call recording for Uruguay
+- libc: libstdc++: Introduce libstdc++_vendor
+- Dialer: Fix calls
+- Dialer: Target current SDK
+- Dialer: Style Settings
+- Dialer: Bring back merge calls
+- Dialer: Fix warning for CallSubjectDialog
+- Dialer: Cleanup BaseAccountType
+- Dialer: Remove unused drawable
+- Dialer: Remove WRITE_EXTERNAL_STORAGE permission
+- Dialer: Replace AsyncTask(Loader)s
+- Dialer: Deal with missing or superflous finals and statics
+- Dialer: Lambs...erm...Lambdas!
+- Dialer: Replace deprecated stuff
+- Dialer: Replace widgets with their AppCompat variants
+- Dialer: Request permissions and launch activities the modern way
+- Dialer: Fix issues and warnings in xml files
+- Dialer: Fix settings
+- Dialer: PendingIntents need mutability flags
+- Dialer: Various other fixes
+- Dialer: Fix crash in CallLog
+- Dialer: Fix callstats
+- Dialer: Remove persistent logger
+- Dialer: Remove BlockedBumberPopulator (sic)
+- Dialer: Apply proper dialog styling to dialog_call_subject
+- Dialer: Fix crash when trying to close system dialogs
+- Dialer: Fix crash when missing BLUETOOTH_CONNECT permission
+- Dialer: Remove different private number display for VZW
+- base: Initial SenseProvider for FaceSense service
+- FaceSense: Vibrate on successful authentication
+- Dialer: InCallDialpad: Make light numbers visible
+- Dialer: Fix Voicemail dialog's action button color
+- Dialer: implement vvm_type_advvm (AT&T VVM)
+- FaceService: Conditionally add ParanoidSense
+- Dialer: Update call end button colors
+- Dialer: Increase icon size for the end call button
+- Dialer: Fix NPE with private calls
+- Dialer: Fix Voicemail playback
+- Dialer: Voicemail: Don't tear down the app
+- Dialer: Update icons with new Material Symbols
+- Dialer: At least show "Bluetooth"
+- Dialer: Request BLUETOOTH_CONNECT
+- Dialer: Kill the Sprint HD call icon
+- Dialer: Use a static symbol for the incall status bar icon
+- Dialer: Replace image- with vector drawables
+- Dialer: Remove a few unused drawables
+- Telephony: Migrate RadioInfo from ScrollView to NestedScrollView
+- Dialer: Fix sound settings not sticking
+- Dialer: Provide proper margin to back icon
+- Dialer: show blocked calls in call log
+- PhoneSwitcher: Fallback to HAL_COMMAND_ALLOW_DATA when DDS switch fails
+- Dialer: convert VoicemailSecretCodeActivity to androidx
+- Telephony: Migrate MainSwitchBar and Switch to Material3
+- Clear cached on TRIM_MEMORY_BACKGROUND
+- Dialer: remove README with false statement pulled from upstream
+- Prevent serial of ro props from self increment
+- Dialer: Make the database compatible with AOSP dialer again.
+- init: Spoof additional props
+- Dialer: Hide call recording if user storage isn't unlocked
+- Dialer: Add microphone to foreground service types
+- init: Spoof encrytion prop as encrypted
+- Settings: Remove remaining hardcoded fonts
+- Dialer: Handle system insets
+- services: Force load FaceSense providers
+- Dialer: Fix in-call RTT banner item colors
+- PhoneSwitcher: Skip state check guard for HAL_COMMAND_ALLOW_DATA users
+- Settings: Add a home icon and Nothing launcher strings
+- Dialer: Disable forceDarkAllowed for contact pictures
+- Dialer: Fix some weird inset behavior
+- Dialer: Fix blinking hint text
+- Telephony: Apply Material You to exposed settings
+- Settings: Set the default wallpaper picker configs
+- Telcomm: Enable support for blocking callers not in contacts
+- init: Wipe resource/package cache on upgrade
+- Dialer: Fix resource imports
+- Dialer: Cleanup imports
+- telephony: Make "Do not ask again" functional
+- AuroraUI: About info
+- [feature] allow hiding navigation ime bar
+- libfs_avb: Allow LKs patched with fenrir to boot on AOSP
+- fastbootd: Always return false for GetDeviceLockStatus()
+- Search: Properly configure settings intelligence for vanilla and gapps builds
+- WallpaperPreference: Properly configure wallpaper package for vanilla and gapps builds
+- [BUGFIX] fix and improve safetynet property spoofing
+- [development-support] adding developer debug hooks
+- [rootbeernative-block] spoofing userdebug properties
+- [development-support] fixing wrong debug hooks placement
+- init: Add more properties for spoof
+- [debug_hooks] fixing usb debug hook application
+- Bug #2377185 Bug #1466655 extend prop recv timeout
+- Introduce `Force LTE_CA` override on per subscription basis [2/3]
+- Settings: Introduce `Force LTE_CA` override on per subscription basis [3/3]
+- Settings: Import updated raw resources from caiman
+- Dialer: Enable call recording over VOICE_CALL source by default
+- Settings: Import SystemProperty List/Switch preference
+- [aorora_ui] Adding settings homepage ui changes
+- [feature] power off verify
+- [init] adding pif
+- [vbmeta] fixing abnormal state
+- [init] persist props setprop whitelist
+- Settings: Import SecureSettingSwitchPreference
+- Add hooks for custom rom hide
+- [init] tcp bbr and buffer tuning
+- [ax_custom_rom_hide] adding dir|permissions
+- [init] adding tricky store port
+- Import missing res-product resources
+- allowing access to tensorflow libs
+- Dialer: Only show RTT button when enabled in accessibility
+- custom_rom_hide: hide VINTF names
+- [ax_bubble_apps] adding bubbles hooks
+- fixing adb service spoofing
+- custom_rom_hide: harden pointer validation across all entry points
+- adding guard to verified_boot_state check
+- custom_rom_hide: improve spoofing
+- custom_rom_hide: fix potential crashes from invalid pointer dereferences
+- [spoofing] cleaning up data/adb crufts
+- custom_rom_hide: Fixing adb root hiding
+- custom_rom_hide: Remove recovery paths
+- custom_rom_hide: hardcoding custom rom hide app white list
+- removing remaining /data/adb crufts
+- EuiccCardController: Avoid NPE for legacy euicc devices
+- Dialer: Bolden search results properly
+- Dialer: Handle unicode search results properly
+- Fix spa search results
+- custom_rom_hide: additional intercepts
+- Settings: Add system wide font changer
+- custom_rom_hide: spoofing improvements
+- custom_rom_hide: perf pass
+- bionic: drop long property-name warning spam
+- RESTRICT AUTOMERGE: Fix remote DoS in decodeWapPdu (b/517376969)
+- Fix StackOverflowError in SatelliteEntitlementController
+- BiometricEnrollActivity: handle null data from credential confirmation
+- custom_rom_hide: fix regressions
+- openssl: Make libopenssl available to DroidfoodAttestationFixer
+- sepolicy: allow rkp_cert_processor to act as a keystore client
+- fixing custom rom hide sysprop | crash issues
+- Complete fix for StackOverflowError in SatelliteEntitlementController
+- Settings: Add floating search bar pref
+- Settings: About banner improvements
+- Settings: Aurora Homepage m3 love
+- Settings: Default homepage search bar m3 love
+- Settings: Homepage styles
+- Settings: Liquid glass extensive
+- Settings: Implement reverse engineered Samsung Now Bar
+- Settings: Resolve affordance shortcut crash launching from Settings
+- Settings: Move the profile icon to the right of the settings title
+- Settings: Homepage icons on the right.
+- DocumentsUI: Add "Add file" action to create and edit blank files
+- DocumentsUI: Implement Google-style Material 3 Search Bar
+- DocumentsUI: Add horizontal Recents carousel with preview cards
+- DocumentsUI: Implement Google Files categories, collections, and all storage sections
+- DocumentsUI: Add floating action bar launching Quick Share and Document Scanner
+- DocumentsUI: Fix symbol resolution and ActionHandler methods for new features
+- DocumentsUI: Ensure theme attributes have safe fallbacks across themes
+- DocumentsUI: Use robust colorBackgroundFloating for cards and search bar
+- DocumentsUI: Use safe textColor and app:tint attributes across all browse landing layouts
+- DocumentsUI: Use ImageButton and standard Button for floating bar and header
+- DocumentsUI: Set Recents as default startup destination
+- DocumentsUI: Add Material 3 accent pill floating action bar for Quick Share and Document Scanner
+- DocumentsUI: Fix category storage sizes, remove duplicate recents, and handle See All navigation
+- DocumentsUI: Fixes and Improvements
+- DocumentsUI: Improve starred files, rotation handling, and dotfile creation
+- DocumentsUI: Improvements and fixes
+- DocumentsUI: Browse, open and act on Safe folder files
+- DocumentsUI: Say when unused apps needs usage access
+- DocumentsUI: Open the bin root in the bin screen
+- DocumentsUI: Bin files the provider will not trash, and round dialogs
+- DocumentsUI: Make Select start a selection, and tidy the action pills
+- Settings: Nowbar theme style
+- Settings: Set user profile to Google services if installed
+- libc: add per-process read-only property override
+- Settings: Round the maximum battery capacity percentage
+- hosts: Resolve the protected download service locally
+- Let PublicComputeRelay link tink-java
+- Trust the Public Compute Relay's local CA
+- SystemUI: Port Samsung's quick panel settings
+- SystemUI: Carry the quick panel and the lock screen extras to Flexiglass
+- Settings: Read an unset Dual Shade preference as Together
+- SystemUI: Let AuroraHub read the SystemUI flags
+- SystemUI: Dress the scene container's Quick Settings in the chosen style
+- SystemUI: Fade a notification's blurred backdrop with the stack
+- SystemUI: Give up a shortcut's blurred backdrop when it fades
+- SystemUI: Keep the hub's swipe off the lock screen's own sideways content
+- DownloadProvider: Don't name ourselves as the installer of our own downloads
+- SystemUI: Add a One UI look to Quick Settings
+- SystemUI: Give the One UI style One UI's own material
+- SystemUI: One UI sliders, and two rows of tiles until the handle is pulled
+- wallpaper: Center wallpapers that have no crop hints on phones
+- SystemUI: Add the Nothing OS clock styles to the lock screen
+- SystemUI: Give the Nothing clocks a date and the weather
+- SystemUI: Let the Nothing clocks take the liquid glass
+- SystemUI: Say why a plugged-in phone isn't charging
+- Settings: Say why a plugged-in phone isn't charging
+- SystemUI: Fix time to full in the last percent of a charge
+- SystemUI: One UI sound mode button, slider insets, and a handle that follows the finger
+- SystemUI: Add Live updates, after Moto's live content
+- Hide developer status from chosen apps
+- SystemUI: Don't freeze touches when waking mid lock transition
+- SystemUI: Give live updates Moto's island, media and flashlight
+- SystemUI: Keep the media player off the custom clock's weather
+- Live updates: a smaller island, tap the camera to switch, any app
+- Dialer: Material 3 Expressive UI overhaul
+- Dialer: Fix crash opening the Statistics and Missed call log tabs
+- Dialer: Fix crash opening Sounds and vibration settings
+- Dialer: Add on-device spam detection
+- Dialer: Detect the user's country for reverse lookup
+- Dialer: Add automatic declining of spam calls
+- Dialer: Add notes on call history entries
+- Dialer: Group call log rows into day blocks
+- Dialer: Show favourites above the call log
+- Dialer: Fix the add favourite button and add call log filter chips
+- Dialer: Fix favourite tap targets and drop the navigation bar panel
+- Dialer: Match stock's dialpad menu, delete and call buttons
+- Dialer: Suggest frequently called contacts on an empty dialpad
+- Dialer: Keep the number on one line in contact search rows
+- Dialer: Match stock's in-call layout
+- Dialer: Put the in-call controls in one row of four with a More sheet
+- Dialer: Scallop the in-call photo while the call connects
+- Dialer: Show four in-call controls per row instead of an overflow
+- Dialer: Add an option to block callers who are not saved contacts
+- Dialer: Allow call recording unless the country is known to forbid it
+- Dialer: look up businesses by name without a location fix
+- Dialer: Survive an in-call intent that carries no action
+- Dialer: Stop in-call dialogs drawing white text on a white panel
+- SystemUI: Make the live updates island a little taller
+- Dialer: Promote in call notification to chip
+- Dialer: Actually run forward lookup without a location fix
+- Dialer: Add Google Places as a forward lookup provider
+- DocumentsUI: Measure the Downloads card off the actual folder
+- Dialer: Use the Material Symbols call glyph for the app icon
+- Dialer: Put the in-call controls on a card at the bottom, as stock does
+- Telephony: Round the corners of call settings dialogs
+- SystemUI: Stand a dual-block tile's label under its icon, not beside it
+- SystemUI: Give Samsung style its own way into edit mode
+- bionic: Strip prop_override_active
+- Dialer: Turn the scalloped photo while a call connects
+- Dialer: Follow the system theme on the call screen
+- Dialer: Make the dialpad digits readable in the light theme
+- Telecomm: Move the call settings screens to Material 3 Expressive
+- Dialer: Fix the assisted dialing settings screen crashing
+- Dialer: Lay settings out as grouped cards with icons, like stock
+- Dialer: Let the user choose how to answer a call
+- Dialer: Silence a ringing call by turning the phone face down
+- Dialer: Send audio emoji into a call
+- Dialer: Manage per contact ringtones from settings
+- Dialer: Add the missing icon for the incoming call gesture row
+- Dialer: Fix two defects in the contact ringtone and audio emoji screens
+- Dialer: Give the audio emoji sheet its own background
+- sepolicy: give zygote_next its own tmpfs type
+- Dialer: Point colorPrimary at the palette's primary
+- Dialer: Make dialog buttons visible
+- Dialer: Stop the dialpad crashing when the phone is turned
+- Dialer: Play the caller's copy of an audio emoji where it can be heard
+- Dialer: Lay out audio emoji the way stock does
+- Dialer: Lay out assisted dialing and display options as stock does
+- soundtrigger: Don't reboot the HAL when a model fails to load
+- SystemUI: Don't crash on TooManyRequestsException in firewall network callback
+- SystemUI: Fill the rows beside a tall QS tile
+- PIF: Mirror HARDWARE into ro.hardware for native/property readers
+- Spoof: Report the spoofed device's board
+- SystemUI: Show the Wi-Fi link and live speed on a large Wi-Fi tile
+- Telecomm: Fix the call blocking switches, and reach every quick response
+- Telecomm: Round the corners of call settings dialogs
+- Telecomm: Build the call blocking switches out of plain rows
+- SystemUI: Build colorized notifications plain on translucent rows
+- Telecomm: Lay the quick responses out below the action bar
+- Telecomm: Make the blocked number dialog buttons readable
+- Dialer: Play an audio emoji on screen as well as into the call
+- Dialer: Let an audio emoji play before throwing the track away
+- SystemUI: Lift the Now bar above a low fingerprint reader
+- Phone: Strip *#*# prefix and #*#* suffix from dialer special codes
+- SystemUI: Stack Now Playing under a Now bar lifted above the reader
+- init: Drop the resource-cache wipe on upgrade
+- services: Add pocket lock
+- Dialer: Add automatic call recording
+- SettingsLib: Import Iconify battery styles
+- SystemUI: Draw the Iconify battery styles
+- services: Let users submit and share crash logs from the crash dialog
+- services: Show the crash dialog on the first crash by default
+- SystemUI: Fix flashlight strength dialog crash with icon packs
+- init: Remove sys property triggering custom rom detect
+- custom_rom_hide: Fix custom rom artifacts detection
+- custom_rom_hide: Exempt zygotes for custom rom path
+- Settings: Show connected devices in hotspot settings
+- Dialer: Fix the dialogs on the Sounds and vibration screen
+- Dialer: Build the remaining platform dialogs with Material
+- Dialer: Replace the platform progress dialogs with a Material one
+- Dialer: Fix clearing the call history
+- Dialer: Build the AppCompat dialogs with Material too
+- Dialer: Move the last two bottom sheets to Material 3
+- Dialer: Round the popup menus
+- Dialer: Build the call stats date range dialog with Material
+- Dialer: Draw the settings choice dialogs with Material
+- SystemUI: Fix content observer leak in settings observerFlow
+- Dialer: Move the last AppCompat buttons to Material 3
+- SystemUI: Fix edge long swipe observer leak in EdgeBackGestureHandler
+- SystemUI: Reload the default wallpaper on night mode change
+- custom_rom_hide: Hide ROM-named RRO overlays from apps
+- Dialer: AudioEmoji fixies
+- bionic: ifaddrs: don't require inet sockets for name/flag resolution
+- UiccController: Notify listeners when SIM types change
+- custom_rom_hide: Do not spoof /data/local/tmp
+- custom_rom_hide: Only hide ROM-named overlays from listings
+- custom_rom_hide: Fix detection leak in substituted fds
+- custom_rom_hide: Spoof st_dev for partition roots on fstat/statx
+- backup: Let Settings run adb backup and restore directly
+- Settings: Add app backup and restore to System
+- Remove emSign Root TLS CA - G3
+- Remove emSign ECC Root CA - C3
+- Remove emSign Root CA - C1
+- SystemUI: Show which apps use the network on a network traffic tap
+- SystemUI: Add a mouse and keyboard mode to the USB mode picker
+- usb: Add a USB mouse and keyboard (HID) function
+- ueventd: Open up /dev/hidg* for the USB mouse and keyboard mode
+- SystemUI: Add a fingerprint water ripple
+- SystemUI: Add a ColorOS 17 Quick Settings style
+- SystemUI: Draw the QS glass material the way ColorOS 17 does
+- SystemUI: Dress notifications and QS dialogs in ColorOS 17 glass
+- SystemUI: Show every USB mode, and let Settings open the touchpad
+- Settings: Add mouse & keyboard to USB preferences
+- SystemUI: Light glass under the finger and follow the glass switches
+- SystemUI: Thin the fills under glass dialogs and notifications
+- SystemUI: Offer webcam in the USB mode picker
+- SystemUI: Round every notification and lighten the dialog blur under glass
+- SystemUI: Put the date, weather and cards behind the depth subject
+- SystemUI: Touch feedback on glass surfaces
+- SystemUI: ColorOS colorful Quick Settings icons
+- SystemUI: Swipe sideways between notifications and Quick Settings
+- SystemUI: Show Smartspace weather in the dual shade header
+- PIF: Revert built-in preset to Pixel 6 Pro for DEVICE integrity
+- SystemUI: Keep the ColorOS QS media panel two tiles tall while playing
+- SystemUI: Don't crash when a QS tile's haptics restart before stopping
+- SystemUI: Give the ColorOS media panel ColorOS's own transport buttons
+- SystemUI: Give the Now bar media pill ColorOS's transport buttons
+- SystemUI: Draw the live update media card like ColorOS 17's capsule preview
+- PIF: Fix DEVICE integrity on unlocked bootloader
+- SystemUI: Rebuild the clock when the clock font overlay changes
+- BatteryService: Debounce NOT_CHARGING flaps on a weak supply
+- imsphone: Clean up tracked calls after IMS setup failure
+- SystemUI: Slide the depth layers from inside, not by the parent's canvas
+- PIF: Move attestation spoof to KeyStore2.getKeyEntry
+- pif: Virtualize the property area for native readers
+- init: Restrict property_service exemptions * also preserve adb auth
+- init: Check before assuming property set is successful
+- PIF: Stop spoofing the launch API level (dead DEVICE lever)
+- PIF: Move builtin preset to Pixel 10 Pro (blazer)
+- custom_rom_hide: Harden custom ROM hiding and improve filesystem handling
+- custom_rom_hide: Mask blocked paths and null-name reads consistently
+- SystemUI: Re-sync SysUiState every time the scene settles
+- SystemUI: Commit the shade-expanded flag with the rest of the state
+- NetworkPolicy: Let Private Compute Core sandboxes through restricted mode
+- Settings: Show Magic Cue on the Compose homepage styles
+- Settings: Add Floating Dock, Shape Grid, Editorial and Health Rings homepage styles
+- custom_rom_hide: Keep substituting files opened with O_NOFOLLOW
+- custom_rom_hide: Preserve canonical proc paths for substituted files
+- SystemUI: Move the volume panel subcomponent into VolumePanelModule
+- Settings: Show Magic Cue's summary on the Compose homepages
+- SystemUI: Restore notification alpha after DOZING->GONE
+- services: Let the default home launcher provide Recents
+- SettingsLib/SystemUI: Fall back to stock battery paths on a bad overlay value
+- SystemUI: Add five Quick Settings styles that lay out the whole panel
+- SystemUI: Share the quick panel brightness bar with the expanded panel
+- PIF: Rewrite the attestation chain for every process of a target
+- Settings: Keep homepage state per instance
+- PIF: Restore the pre-A13 launch level and mirror the patch prop
+- PIF: Scope the profile like PlayIntegrityFork and keep real HARDWARE/BOARD
+- trickystore: Match Tricky Store's attestation for the Play Store
+- PIF: Keep DroidGuard on the built-in Pixel 6a profile
+- PIF: Move the built-in preset to the ZP11.261016.008 Pixel 6a canary
+- SystemUI: Add Shape Thumb, Aurora Gradient, Editorial and Tonal Fill volume styles
+- SystemUI: QS aurora styles: readable Editorial type, themed headers
+- SystemUI: Make the back gesture look selectable, restore stock arrow
+- SystemUI: Let Aurora Gradient and Editorial volume styles follow the theme
+- SystemUI: QS: hold the edit button to open AuroraHub's QS page
+- services: Give crash log uploads more time and retry once on timeout
+- SystemUI: Expose members used by prebuilt Pixel SystemUI classes
+- trickystore: Re-read the keybox in hasKeyboxes()
+- keystore2: pass caller uid to the certificate post-processor
+- DroidfoodAttestationFixer: init CertificateChain with defaults
+- TrickyStore: cover native keystore2 attestation callers
+- sepolicy: let system_server host rkp_cert_processor.service
+- SystemUI: Match the Now bar glass to the shortcuts and fade its blur on unlock
+- SystemUI: Show each QS style's own layout in edit mode
+- SystemUI: Edit QS tiles in the panel style's own layout
+- SystemUI: Make lockscreen media art work with the scene container
+- SystemUI: Rework edge light after Samsung's edge lighting
+- SystemUI: Add Edge Lighting+ particle effects to edge light
+- SystemUI: Complete the Samsung edge lighting and Edge Lighting+ set
+- SystemUI: Stop the Wi-Fi tile showing "Networks unavailable" while connected
+- SystemUI: Bring the One UI QS style up to One UI 9
+- SystemUI: Match the One UI media card's controls to One UI 9 and our player
+- trickystore: NATIVE-mode verifiedBootKey/Hash override
+- SystemUI: Match the One UI edit grid to its panel
+- SystemUI: Size the One UI media card's previous/next to its play glyph
+- SystemUI: One UI 9 bars - level readouts and a round button apart
+- SystemUI: Let the One UI tile box fold down to a single row
+- DnsResolver: Add a uBlock-style ad blocker
+- SystemUI: One UI media card taps, wave and seeking
+- SystemUI: One UI 9 play/pause in the One UI media card
+- SystemUI: Hide the instant access switch in the separate layout
+- SystemUI: Redraw the glass clock when anything inside it changes
+- SystemUI: One UI 9's music wave on the Now Bar
+- SystemUI: Now bar glass without its bevel, and no deck through the glass
+- Settings: Glass bevel switch for the Now bar
+- SystemUI: Dynamic clock style that makes room around the subject
+- SystemUI: Keep Pulse in sight under the depth effect
+- SystemUI: QuickStar's Coloring for the One UI quick panel
+- SystemUI: Port One UI 9's stretch clock to the dynamic clock
+- SystemUI: One UI QS: a picture per tile, bar, box and media player
+- SystemUI: dynamic clock: all of One UI's font faces, edit in place
+- Settings: Report storage and memory like stock on the homepage
+- SystemUI: dynamic clock: One UI's motion faces (Modern Line, Big, Layered)
+- SystemUI: status bar clock: optional date before the time
+- SystemUI: One UI QS: QuickStar's Advanced layout
+- SystemUI: Stretch the dynamic clock figure by figure
+- SystemUI: Combined battery, Wi-Fi and signal status icon
+- Settings: Redesign About phone with a Lottie banner and bento
+- TrickyStore: default Mir Pay and Revolut to NATIVE attestation targets
+- Settings: About banner v9 Lottie
+- TrickyStore: expand default NATIVE attestation targets
+- TrickyStore: always keep payment apps NATIVE, even with a custom target list
+- SystemUI: One UI QS: dark tile box handle on light Coloring backgrounds
+- libc: zero-pad property values on update to clear raw-area residue
+- SystemUI: Let users size the combined status icon
+- custom_rom_hide: re-apply auroraOS ROM-specific config
+- custom_rom_hide: restore third-party ROM-prop hiding (port of 245ad0ac1)
+- custom_rom_hide: stop over-spoofing that native RASPs detect as tampering
+- custom_rom_hide: exempt Paytm/AU0101 from libc hooks (RASP detects them)
+- SystemUI: Cap the combined icon size at 130%
+- SystemUI: One UI QS: brightness glyph moves past the thumb like volume
+- SystemUI: Make double tap to sleep work with the scene container
+- Import the mystic attestation cert processor
+- SystemUI: Volume dialog: give feedback when picking a ringer mode
+- SystemUI: Tuck lock screen notifications into the Now bar
+- SettingsLib: Let the theme supply the restored stateful row background
+- Settings: Make Liquid Glass real glass
+- ProcessList: Isolate app data for every target SDK
+- Settings: Add a clarity control for Liquid Glass
+- WMShell: Add ColorOS app-to-app slide transitions
+- Dialer: Use Notification.CallStyle for call notifications
+- SystemUI: Now bar notifications: share the clock area out like ColorOS
+- SystemUI: Now bar notifications: compact clock, full list, lyrics aside
+- TrickyStore: default AU 0101 to NATIVE attestation
+- SystemUI: Now bar notifications: ColorOS deck and capsule morph
+- custom_rom_hide: obfuscate ROM/root/package tells in libc .rodata
+- PIF: Keep the Play Store on the real identity for beta/canary prints
+- init: Drop non-Pixel SafetyNet props that RASPs flag as spoofing
+- custom_rom_hide: make obf key volatile so -O2 can't fold the plaintext back
+- libc: neutralize path-policy symbol names that RASPs flag in .symtab
+- trickystore: stop spoofing Paytm's attestation (Protectt false positive)
+- SystemUI: Now bar capsule: fit the clock above the folded deck
+- SystemUI: Now bar capsule: ColorOS folded deck layers, swipe to fold
+- SystemUI: Drop stale pointers in NestedDraggable down tracking
+- Revert Now bar notification capsule
+- SystemUI: Now bar: swipe up into full-size Now cards
+- SystemUI: Keep a disabled NestedDraggable attached until its gesture ends
+- Dialer: Match Google Dialer's contact search results
+- Dialer: Rank and annotate the search results that regular search really uses
+- Dialer: Tint the expanded search bar like Google Dialer
+- Dialer: Morph the search pill into the header like the Material SearchView
+- Dialer: Add the call assist speech pipeline
+- Dialer: Add Direct My Call
+- Dialer: Add call notes with on-device summaries
+- Dialer: Add Hold for Me
+- Dialer: Add Call Screen
+- Dialer: Replace window action bars with Google Dialer's app bar
+- Dialer: Drop the rule between settings groups
+- Dialer: Use Google Dialer's own Audio Emoji sounds and animations
+- Dialer: Screen spam, unknown and hidden callers automatically
+- Dialer: Name businesses on calls with Google Places
+- Dialer: Show Call Screen transcripts in call history
+- MicrogUtils: allow the Google Dialer identity for caller-ID
+- Dialer: Business caller ID from Google's own lookup service
+- SystemUI: Ask for unlock before chosen QS tiles work on a secure lockscreen
+- SystemUI: Now cards: above the shortcuts, unlock off, long swipe, clock fit
+- services: Don't show first-crash dialogs for isolated processes
+- DeveloperStatusHider: Protect AU 0101 by default and spoof test-keys
+- Dialer: Show calls from every source in the call log
+- SystemUI: Now cards: fit custom clocks, fade the shelf and indication
+- libc: Increase PROP_OVERRIDE_MAX to 64
+- trickystore & DeveloperStatusHider: Stop spoofing AU 0101 attestation and fix debug prop seam
+- apexd: Allow relabeling dm_device nodes to apex_dm_device
+- SystemUI: Allow skipping the SIM PIN screen
+- trickystore: fix GENERATE attestation to match genuine KeyMint on broken-TEE devices
+- SystemUI: Align custom status bar icons with the stock ones
+- Settings: Enable developer options from the Android version build number
+- WMShell: Show the home screen's themed icon on splash screens
+- SystemUI: Make the live updates island a configurable capsule
+- SystemUI: Shrink tall lock screen clocks for notifications
+- SystemUI: Fill notification rows in while dozing
+- SystemUI: Add a liquid island style to the live updates capsule
+- SystemUI: Fix the live updates capsule's cards and settings
+- SystemUI: Keep glass notifications readable on any wallpaper
+- SystemUI: Keep glass heads-ups and section headers readable
+- Dialer: Show Telegram calls in the call history
+- NMS: Let the Dialer log Telegram's calls
+- Dialer: Name the number the phone call action of Telegram calls dials
+- ContactsProvider: Link Telegram contacts by phone number
+- Dialer: Call back in the app a call was made in
+- Settings: Draw the Liquid Glass wallpaper in our own window
+- Dialer: Make shortcuts work
+- pm: Scan only the chosen phone app on GMS builds
+- SystemUI: Dark lock screen status bar on light wallpapers
+- RemoteProvisioningService: defer rkpd binds while the system user is unlocking
+- SystemUI: Draw the capsule's media card as MT Capsule's player
+- SystemUI: Draw the capsule's flashlight, progress, timer and call cards as MT Capsule's
+- SystemUI: Add MT Capsule's volume and charging cards to the capsule
+- SystemUI: Add MT Capsule's Mini Capsule events to the capsule
+- SystemUI: Show picked apps' notifications as MT Capsule's message card
+- SystemUI: Add MT Capsule's gesture actions and cards to the capsule
+- SystemUI: Colour the Now bar's lock screen message for the wallpaper
+- SystemUI: Fix the capsule's MT cards after testing them on device
+- pm: Make the chosen phone app the default dialer
+- trickystore: fix Kotak811 Appdome block via framework-hook attestation target
+- SystemUI: Narrow the music capsule and scroll its title past the camera
+- SystemUI: Add HyperOS pull-down spread for the separate shade
+- SystemUI: Enable long-press to customize lock screen
+- SystemUI: Open the lock screen customize pill where it was held
+- SystemUI: Lock for real when tapping to sleep
+- Settings: Liquid Glass follows the wallpaper for light or dark
+- Settings: fix Dark theme switches under Liquid Glass
+- USB preferences: bring back the USB header, as stock
+- SystemUI: OEM unlock transitions
+- SystemUI: unlock transitions: ColorOS stock timings
+- SystemUI: Fade the QS shade's scrolling edges instead of cutting tiles off
+- SystemUI: dump why unlocked screen-off is not controlled
+- SystemUI: Draw the lock screen customize pill in Compose
+- Audio/SystemUI: follow the system sound pack
+- MediaRouter: Show available Wi-Fi displays in the cast chooser
+- SystemUI: Liquid glass option for every statusbar clock chip
+- SystemServer: let the Mystic daemon own rkp_cert_processor.service
+- DroidfoodAttestationFixer: log the backend's rejection message
+- backend: scaffold our own Mystic overwrite backend (Cloudflare Worker, placeholder CA)
+- DroidfoodAttestationFixer: talk to the auroraOS backend over HTTPS POST
+- Telecomm: Put WhatsApp calls in the call log
+- mystic-overwrite-worker: deploy as a Workers Custom Domain
+- NetworkSecurityConfig: Don't require CT for the compute relay host
+- libstdc++: make libstdc++_hdrs available to all images
+- frameworks: replace javadoc @hide with @Hide on local additions
+- SystemProperties: use @Hide on getPropertyOverride
+- SystemUI: adapt Aurora QS, Now cards and live updates to QPR2 APIs
+- SystemUI: anchor the island start space on the primary chip
+- Revert "config: Disable packages not in cp4a"
+- Android.bp: set optimize for PlatformComposeCore dependency
+- DocumentsUI: Use isInternalStorage in place of isPhoneStorage
+- SettingsGoogle: Drop duplicate SpaSearchProvider declaration
+- EdgeLauncher: Use enableBubbleAnything in place of enableCreateAnyBubble
+- preferences: Add PreferenceSurface so hosts can swap the row background
+- zumapro: Let Settings record the fingerprint screen protector
+- SettingsGoogle: Add the camera category to accessibility settings
+- zumapro: sepolicy: Sync vendor contexts with CP4A
+- dev: Teach the sepolicy and aconfig syncs about release updates
+- release: Import factory caiman-cp4a.261205.008.b2 aconfigs into CP4A
+- pixel: sync files from cp4a factory image
+- gms: Correct PixelSupportPrebuilt
+- Dialer: Inline the hidden voicemail transcription constants
+- Dialer: Reach the transcription constant through NewCall
+- Dialer: Hoist the transcription constants to the query helper
+- Updated translations
+- caiman: Update to cp3a.261005.005
+- blazer: CP2A.260605.012 extraction
+- overlays: Include the Pixel 10 devices
+- blazer: Drop the duplicate PixelBatteryHealthOverlay
+- muzel: 10 series cp3a.261005.005 extraction
+- overlays: Rename the auto-generated RRO packages
+- overlays: Welcome stallion and tegu
+- overlays: cheetah-cp3a.261005.002.a1
+- overlays: panther-cp3a.261005.002.a1
+- overlays: lynx-cp3a.261005.002.a1
+- split-off! SettingsGoogle: Drop duplicate SpaSearchProvider declaration
+- localepicker: Port the setup wizard locale picker from CP4A
+- biometrics: Port the remaining CP4A enrollment changes
+- Restore CP4A behaviour lost in several controllers
+- bluetooth: Offer Pixel Troubleshooting from the pairing and device screens
+- fuelgauge: Restore CP4A behaviour in battery settings
+- Restore CP4A behaviour in Simple View, contextual cards and satellite SOS
+- update: Port the Software update page from CP4A
+- PackageManager: Key the package parser cache on the build time
+- Read the framework resources CP4A actually uses
+- Launcher3: Search through Pixel Search when it is installed
+- gms: Add the Pixel Search launcher connector stub
+- Link fingerprint-ext V3
+- interfaces: Bump fingerprint-ext to version 3
+- biometrics: Finish the Hare enrollment screens from CP4A
+- Launcher3: Skip the supplemental lookups when Pixel Search answers
+- bootanimation: Fit the animation space to the display instead of stretching
+- overlays: caiman-cp4a.261205.008.b2 update
+- mystic-overwrite-worker: preserve the original leaf extensions
+- modules: Updates from blazer-cp4a.261205.008.b3
+- fuelgauge: Drop strings that Settings defines per product
+- fuelgauge: Read the two shared battery strings from Settings' R
+- Launcher3: Show Pixel Search's zero-state suggestions
+- zumapro: Update props from CP4A
+- gms: Sync Pixel Search grants, photo picker overlay and props with CP4A
+- overlays: caiman: Add PixelBatteryLotXOverlay
+- power: Port the full CP4A thermal shutdown mode
+- statusbar: Match CP4A adaptive charging threading
+- columbus: Port the CP4A Quick Tap app launcher
+- power: Follow the charge limit setting into the HAL
+- dreamliner: Port the CP4A dream component migration
+- columbus: Report CHRE nanoapp events as in CP4A
+- keyguard: Request the pre-auth refresh rate through AuthController
+- setup: Register the platform-switch receiver as in CP4A
+- minmode: Port CP4A MinMode
+- Make Coversheet and cutout emulation their own startables as in CP4A
+- assist: Bring OpaLayout's home button behaviour up to CP4A
+- ambientmusic: Marquee long song titles as in CP4A
+- interfaces: Bump google_battery to version 5
+- SettingsGoogle: Build against google_battery V5
+- SystemUIGoogle: Build against google_battery V5 and pixel-power-ext V2
+- SystemUIGoogle: Port CP4A battery event settings sources and time predictions
+- SystemUIGoogle: Port Extreme Charging from CP4A
+- SystemUIGoogle: Port CP4A Android Auto AOD suppression
+- caiman: Declare Gemini Intelligence experience
+- Port CP4A notification summarization glow
+- Port CP4A Blueflax lock screen shortcut
+- Port CP4A ContextualCursorService
+- Port CP4A Kitt charging session to DockObserver
+- Port CP4A smartspace pager arrows and card background
+- bcsmartspace: Add resources for pager arrows and card background
+
+Build Date : 13/12/2026
+Source Changes
+- fwb: Delete media tests
+- fwb: Remove unnecessary videos
+- audio: Add audio amplifier HAL
+- stagefright: Fix buffer handle retrieval in signalBufferReturned
+- stagefright: Fix SurfaceMediaSource getting handle from wrong position issue
+- libhardware: Add new display types.
+- frameworks: Update HIDL overrideFormat from HAL
+- keymasterV4_0: Tags support for FBE wrapped key.
+- base: Add system utils
+- Revert "stagefright: remove Miracast sender code"
+- libstagefright_wfd: compilation fixes
+- Revert "Removed unused class and its test"
+- libstagefright_wfd: video encoder does not actually release MediaBufferBase when done
+- base: Update some icons to MD2
+- CarrierConfigManager: enable LTE+ icon by default
+- Partial revert "Move unused classes out of stagefright foundataion"
+- core: pm: Wipe package cache on upgrade
+- libstagefright: Remove libmediaextractor dependency
+- bluetooth: do not fatally error on unknown packet types
+- Add more device key actions
+- Ask pin for shutdown/reboot on secure lockscreen
+- Revert "fpc: keep fpc in system-background"
+- base: Add support for custom fonts [SQUASHED]
+- [WA] Codec2: queue a empty work to HAL to wake up allocation thread
+- ThemedResourceCache: Replace ArrayMap with HashMap for performance
+- LocalServices: Replace ArrayMap with HashMap for performance
+- SystemServiceRegistry: Replace ArrayMap with HashMap for performance
+- Trace: Disable debug tracing on production builds
+- LayoutInflater: Opportunistically create views directly for performance
+- display: Don't spam log when display state changes
+- codec2: a workaround to solve backward compatibility issue
+- graphics: Override system fonts with user-selected overlays
+- Wifi: Ingore miracast scan from connectivity manager
+- codec2: add smoothfactor when checking n-th work
+- SettingsLib: Update LTE+ icon as per new Silk design
+- PermissionController: Enable usage timeline for all permission groups
+- pm: Add seamless migration between test and release keys
+- Paint: Enable subpixel text positioning by default
+- SettingsLib: Update 4G+ icon to Silk design as well
+- CCodec: Use pipelineRoom only for HW decoder
+- ThemeOverlayApplier: Catch a potential NPE.
+- Add group audio to vendor.media.omx service
+- PermissionController: Bring in the new icon
+- ThemePicker: Bring in the new icon
+- ThemePicker: Override WallpaperCropper
+- CAMX: CHI: Added support for handling jpeg debug data.
+- base: support per-app volume [2/3]
+- SystemUI: Add hotspot toggle in QS internet dialog
+- SystemUI: mark reevaluateSystemTheme as protected so we can access it
+- Camera: Avoid roundBufferDimensionsNearest also for HAL_PIXEL_FORMAT_BLOB
+- Camera: Skip stream size check for whitelisted apps
+- btaudio: aidl: Support offloading all LDAC qualities
+- CCodec: Avoid OOB memory access in some cases
+- btaudio: aidl: add 16 bit sample rate for aptX offloading
+- CachedAppOptimizer: Pageout File pages during system compaction
+- KeyguardIndication: Fix glitchy charging info on AOD
+- Frameworks: Enable VoNR by default
+- Camera: Allow privileged camera apps to create raw streams
+- ShadeHeaderController: Add date, clock & battery click actions
+- Ship as auroraOS based on LOS
+- stub: Import extra color bundles from CP2A
+- SettingsLib: Update 5G+ icon to Silk design
+- CarrierConfig: allow toggling VoWiFi while roaming by default
+- HACK: telephony: Conditionally force enable LTE_CA
+- Add .gitupstream file
+- base: Introduce Smart 5G service [1/2]
+- SystemUI: Refresh system icons on theme change
+- [SQUASH] Implement DeviceConfigUtils and service
+- PermissionController: Remove check/s for permission controller version
+- camera: Make overrideFormat from reserved fields opt-in
+- audioflinger: Do not allow DAP effect to be suspended
+- LockPatternUtils: Decrease minimum pin length for auto confirmation
+- codec2: Extend the queue empty work hack to MTK decoders too
+- SettingsProvider: Resolve google gms configurator denials
+- TunerService: Add parseInteger method
+- ThemeOverlayApplier: Exclude Launcher3 and Themepicker overlays
+- SystemUI: Disable dagger.fastInit option
+- interfaces: Introduce accessories interface
+- lineage-sdk: Implement Lineage accessories service
+- lineage-sdk: Include all AIDL source files
+- CCodecBuffers: allocate vector by using reserve API
+- services: Allow signature spoofing on user builds
+- Disable useless Keystore features
+- compatibility_matrices: Allow radio 1.5 on target-level 7
+- CachedAppOptimizer: Initialize compactProfile and compactTime
+- Introduce bootanimation styles [1/3]
+- av: Add missing support for proxy out
+- accessories: Add mock implementation
+- accessories: Add a support library
+- fpc: Fix potential nullptr derefs
+- core: Introduce SystemRestartUtils
+- SystemUI: Add ability to hide carrier name on lockscreen [1/2]
+- SystemUI: Introduce Clock face feature
+- ignore factory reset protection (FRP)
+- pm: Don't log every getInstalledPackages call
+- SystemUI: Clocks: Add various clock styles
+- Status Bar Tuner: Fix preference icon tint
+- Camera: Maintain set of non-external cameras
+- Camera: Remap camera IDs by property if it is defined
+- disable buffer permission enforcements when using pixel launcher
+- [InsetsStateController] replacing arraymap usages with hashmap
+- [axion_sysui] back gesture UI changes
+- cec: Don't spam "Machine is not on the network"
+- [pm] fixing signature spoofing for microG revanced
+- PackageManagerService: Wipe resource/package cache on upgrade
+- SystemUI: Lock Screen Clock Accent Color Option
+- radiocompat: Implement iccCloseLogicalChannelWithSessionInfo()
+- [feature] allow hiding navigation ime bar
+- SystemUI: Improve clock face color option
+- DeviceIdleController: fix google gms idle whitelist security exception
+- SafetyCenter: Declare Advanced Protection related safety sources
+- camera: bypass roundBufferDimensionNearest for Y8
+- [sysui] adding logic for tiles without config
+- [feature] adding wifi standard icon
+- Parts: Enable advanced power menu by default
+- libstagefright: Conditionally disable `thumbnail_block_model`
+- SystemUI: InternetTileNewImpl: Fix secondary click
+- libradiocompat: Deprecate getDeviceIdentity and use getImei instead
+- base: Add an icon for NR_SA (5G Standalone) data connection
+- hwui: Fix flickering issue in streaming video cases
+- [enhance] notification listener add/remove enhancement
+- Prevent NPE on SharedConnectivityService on GMS builds
+- SystemUI: Grant ambient indication permission
+- SystemUI: Enable lockscreen shortcuts
+- systemui: Requirements for SystemUIGoogle
+- camera: bypass `isSensorPixelModeConsistent` check for priv-app camera apps
+- [game_manager_service] treat gamespace apps as games
+- PermissionController: Use headline font from framework resource
+- [axion_sysui] adding ripple toggle
+- audio: Allow opting out of speaker_layout_channel_mask field
+- Introduce `Force LTE_CA` override on per subscription basis [1/3]
+- [services] adding axion services integration
+- [services] adding axion system server hooks
+- [axion_sysui] adding AxColorScheme
+- [sysui] disabling development settings footer text
+- [axion_sdk] adding axion compose
+- [ax_utils] adding scrimutils
+- [ax_utils] adding weaklistenermanager
+- [ax_utils] adding mediasessionmanager
+- [bugfix] fixing visualizer not working on bluetooth audio
+- [custom_sysui] adding axion startable module
+- [keybox] tricky store port integrate
+- [play_integrity_fix] adding play integrity spoofing
+- base: Add support for window ignore secure [1/2]
+- bpfloader: Allow overriding kernel version
+- [ax_force_full_screen] fixing force full screen feature
+- [feature] adding blur intensity settings
+- [bugfix|per_app_volume] fixing per-app volume ux
+- fixing logspam denials on non-qcom devices
+- SystemUI: Apply wifi and signal icon styles last
+- PermissionController: Add missing permission groups
+- SystemUI: Implement weather views for clock styles
+- SystemUI: Add layout section for clock style
+- SystemUI: Hide clock properly when clock style set
+- SystemUI: Allow adjust height of lockscreen clock styles [1/2]
+- SystemUI: Add support custom clock color [1/2]
+- Revert "SystemUI: Add powershare QS tile"
+- SystemUI: Add block and bubble to no-color exclude list
+- WallpaperPicker2: Add missing strings, permissions and package exclusions
+- ThemePicker: Import google cinematic, ai wallapers, live effects and theme pack support
+- search: Override package name only if not set by the caller
+- search: Make setPackageName accessible by Launcher3
+- Copy s/android-4.19 to t/android-4.19
+- Align t/android-4.19 with t/android-5.10
+- compatibility_matrices: Add kernel_config_t_4.19
+- [ax_custom_rom_hide] adding apps filter hooks
+- [ax_volume] adding axion volume provider
+- [per_app_volume] av: support per-app volume [1/3]
+- audio: Remove UID check from per-app volume commands
+- SystemUI: Import stylish clock styles
+- SystemUI: Allow change custom lockscreen clock size [1/2]
+- SystemUI: Fix smartspace weather icon launch
+- SystemUI: Clocks: Various layout and font fixes
+- [ax_custom_rom_hide] blocking untrusted app lineage service checks
+- [ax_essentials] adding essential notifications lite
+- [feature] adding force stop functionality when using clear shortcut
+- [feature] adding AxBraviaEngine support
+- [feature] adding ax doze gestures
+- [ax_edge_light] adding edge light feature
+- SystemUI: ClockStyle: consolidate and sync with upstream improvements
+- [feature] adding screenshot sound toggle
+- [ax_media_art] adding lockscreen media art
+- [ax_pulse] adding pulse visualizer
+- [feature] adding data disabled icon toggle
+- [feature] adding show 4g instead of lte toggle
+- [ax-theme-engine:modular-font] user selected font integrate
+- [ax_sound] adding multi-media focus support
+- [ims] adding target_ims_override flag
+- services: Introduce Shake Gestures [1/2]
+- [feature] add three finger swipe actions/screenshot combo intercept
+- [feature] partial screenshot port
+- [feature] adding support for game space
+- [feature] adding usb prompt bottomsheet
+- SystemUI: Make access fields protected for SystemUIGoogle
+- SystemUI: Added new clock styles
+- SystemUI: Add custom clock aod transition [1/2]
+- adding keyguard overlay manager
+- threadnetwork: Allow overriding apex init_rc
+- ThemePicker: Handle missing options properly
+- data: Add MANAGE_ROLE_HOLDERS permission to Settings
+- [bugfix] fixing status bar tuner battery preference
+- CCodecBufferChannel: fix VT video freeze after app resumes from background
+- [spoofing | bugfix] fixing spoofing structure
+- SystemUI: Prevent the clock font from resetting after long idle
+- compatibility_matrices: Add kernel_config_t_5.4
+- Copy s/android-5.4 to t/android-5.4
+- Align t/android-5.4 with t/android-5.10
+- t/android-5.4: Bump min LTS version
+- SystemUI: Introduce new oem like clock styles
+- SystemUI: Fix custom clock scale clipping
+- compatibility_matrices: Add kernel_config_t_4.14
+- Copy s/android-4.14 to t/android-4.14
+- Align t/android-4.14 with t/android-4.19
+- SystemUI: Add more clocks [1/2]
+- WallpaperPicker2: Fill the suggested photos carousel with default wallpapers
+- WallpaperPicker2: Support multiple ACTION_PARTNER_CUSTOMIZATION packages
+- ThemePicker: Replace themed icon toggle with multi-style chip selector
+- SystemUI: Fix up and improve clock styles
+- SystemUI: Refactor clock styles for perf
+- ThemePicker: Add border themed icons option
+- WallpaperPicker2: Add updateFont() to ClockViewFactory
+- ThemePicker: Add lockscreen clock font picker
+- ThemePicker: Replace clock font with our custom font selection
+- SystemUI: Long press hotspot toggle to open hotspot settings
+- VibratorInfo: Downgrade invalid frequency profile log to warning
+- AconfigFlags: Cache failed package loads to suppress repeated errors
+- AbstractPerUserSystemService: Downgrade missing service log to warning
+- BluetoothPowerStatsCollector: Downgrade energy info failure to warning
+- ThemePicker: Add custom lockscreen styles
+- SystemUI: Hide smartspace on custom clock syle
+- SystemUI: Implement WeatherViewController via Smartspace
+- sensors: aidl: multihal: Add soong config to build as 32-bit
+- SystemUI: Clocks: remove default clock from hierarchy for custom styles
+- SystemUI: Keyguard preview: render custom clock style
+- SystemUI: Add lock screen depth effect (clock-side renderer)
+- ThemePicker: Add Depth Effect customization option
+- SystemUI: Refresh status bar icons on theme change under connected displays
+- SystemUI: Update default keyguard affordance config
+- base: Relaunch activities when the system font changes
+- ThemePicker: add color, AOD transition, size & height controls to custom clock style sheet
+- base: Override variable-* font families with the user font
+- SystemUI: Add themeable UDFPS icon and recognizing animation
+- compatibility_matrices: Allow gnss AIDL v1 on target-level 7
+- PlayIntegrity/TrickyStore: system-wide spoof + builtin default props
+- AppIdPermissionPolicy: Handle unknown split source permissions gracefully
+- Spoof: Drop the gameprops spoof and fix the addFileToMapIfSameOrNewer call
+- SystemServer: Don't start ThemeEngineManagerService
+- ThemePicker: Fix build errors in the clock sheet and option binder
+- ThemePicker: add Google AI icons support
+- Grant search and stats permissions to Launcher privapp
+- SmartSpace/Custom clock crash fix
+- Match Stock Privacy Indicator Icons
+- SystemUI: Tint the privacy indicator/dot with the device accent color.
+- core/services: Spoof ThemePicker as google signed
+- ThemePicker: Local IconPack support
+- ThemePicker: Live icon preview
+- Spoof: Fixes and improvement
+- SystemUI: Add custom power menu styles
+- SystemUI: Add more custom power menu styles
+- Build: Allow reflective spoofing of build fields on Android C
+- ThemePicker: Integrate liquid glass theme style
+- SystemUI: Liquid glass QS v2
+- Backgrounds: Advertise wallpapers through the modern partner scheme
+- SystemUI: Kayguard shortcut customization
+- SystemUI: Liquid glass imporvements
+- ThemePicker: Affordance styles
+- ThemePicker: Add reset button to sliders
+- ThemePicker: Disable custom clock style preview in basic clocks
+- SystemUI: Disable custom clock style preview in basic clocks
+- WallpaperPicker2: Exclude live effects from Live wallpapers
+- ThemePicker: Fingerprint customization
+- SystemUI: Fingerprint liquid glass customization
+- WallpaperPicker2: Support downloadable live wallpapers
+- ThemePicker: Liquid glass custom clock styles
+- SystemUI: Liquid glass custom clock styles
+- SystemUI: Add data disabled icon to custom signal icons
+- WallpaperPicker2: Implement google reverse recent wallpaper carousel
+- Backgrounds: Update script to manage newly discovered wallpapers
+- Backgrounds: Add ascension teal dark as we are using a new default wallpaper
+- SystemUI: Add windowIsTranslucent to dialog theme
+- SystemUI: Show the live charger input on the lock screen
+- SystemUI: Support custom application shortcuts for lock screen quick affordances
+- ThemePicker: Add custom app picker for lock screen shortcuts
+- SystemUI: Implement reverse engineered Samsung Now Bar
+- ThemePicker: Allow to scroll in clock styles
+- SystemUI: QS/Notification blur customization
+- SystemUI: Add app spoof service
+- SystemUI: Plugin and Typeface log spam fixes
+- SystemUI: Resolve crash when playing music and phone rotates
+- SystemUI: Resolve media notification color
+- SystemUI: Add missing permissions for DocumentsUI
+- SystemUI: Add support for adjusting the status bar l/r padding and height
+- PIF: spoof first_api_level at the property layer (Java + native)
+- base: Fix SystemUI crash on every configuration change with a custom font
+- SystemUI: Allowlist the Google clock plugins
+- SystemUI: Update fonts on configuration change
+- SystemUI: Expire media resume controls faster and drop them on reboot
+- SystemUI: Let quick quick settings page through every tile
+- SystemUI: Add a live editor to the power menu
+- SystemUI: Pull more sports data and increase bar sizes
+- SystemUI: Let QS tiles be resized to any width and height
+- trickystore: load EC keyboxes by building Conscrypt-usable private keys
+- SystemUI: Give each QS tile its own height, and page by height
+- SystemUI: Follow the playing song's lyrics on the lock screen
+- SystemUI: Keep the window glass off edge-to-edge dialogs
+- SystemUI: Draw the volume dialog as Liquid Glass
+- BatteryService: Let the device correct the reported design capacity
+- SystemUI: Let the volume blur be turned up or down
+- base: Keep a name for the stock font so the default can be restored
+- ThemePicker: Stop asking the first-party services that will never answer
+- bluetooth/aidl/default: Fix CPU spin while waiting for HCI
+- SystemUI: Draw the wallpaper subject over the clock instead of cutting it out
+- ThemePicker: Add a spatial effect switch and a tilt sensitivity slider
+- ThemePicker: Set as Google wallpaper package
+- SystemUI: Blur behind a pinned heads-up under the glass style
+- PIF: Switch back to Pixel 10 Pro
+- AppSpoofService: Add built-in app spoof entries
+- SystemUI: Give the split Wi-Fi and mobile tiles a screen each
+- pm: Let Launcher3 present the Pixel Launcher's 1st-party signature
+- SystemUI: Unhinge the hotspot row from the mobile one
+- SystemUI: Draw the Now bar's charging entry as a gauge
+- SettingsProvider: Don't let setup wizard pick the power button's job
+- SystemUI: Show today's data usage on the Wi-Fi and mobile tiles
+- ThemePicker: Talk to the launcher's AI icon theme API
+- ThemePicker: Add the Mono icon style
+- ThemePicker: Offer the Nothing clock styles
+- ThemePicker: Read the selected clock style's name
+- WallpaperPicker2: Always apply the status bar inset to the toolbar
+- ThemePicker: Point launcher_overlayable_package at NexusLauncher
+- SystemUI: Switch to aurora_compose
+- StatusBarSettings: List the Iconify battery styles
+- ThemePicker: Choose the shade clock's font from the clock style sheet
+- MatroskaExtractor: Support AC3, E-AC3 and DTS
+- MPEG4Extractor: Recognize DTS in mp4a entries
+- ATSParser: Accept the Blu-ray DTS stream types
+- WallpaperPicker2: Let Theme Packs set its wallpaper and query recents
+- ThemePicker: Suggested photos from Google Photos and stock category page
+- WallpaperPicker2: Match Google's wallpaper categories page
+- WallpaperPicker2: Keep the collapsed previews at Google's size
+- ThemePicker: Draw icon pack previews like the launcher
+- WallpaperPicker2: Give the applied live wallpaper a real thumbnail
+- ThemePicker: Show the generated AI icon theme next to Create
+- ThemePicker: Offer the Dynamic clock style
+- ThemePicker: The dynamic clock's panel
+- ThemePicker: dynamic clock lists all of One UI's font faces
+- ThemePicker: dynamic clock: motion faces, bigger previews
+- Backgrounds: Add auroraOS wallpapers
+- Backgrounds: Add auroraOS cascade, petals and ribbon wallpapers
+- Backgrounds: Drop bg_ prefix from auroraOS wallpapers
+- ThemePicker: Backdrop online wallpaper collections
+- ThemePicker: Resolve the icon provider through HomeActivityResolver
+- WallpaperPicker2: Find the launcher when no default home is set
+- MediaCodecBuffer: Allow setRange on null-backed buffers
+- DrmHalHidl: Implement requiresSecureDecoder fallback for HIDL < 1.4
+- Backgrounds: Add auroraOS logo wallpapers
+- Backgrounds: Add eight colored auroraOS wallpapers
+- Backgrounds: Store the auroraOS wallpapers as lossless WebP
+- accessories: support: Add uevent listener
+- SF: Hold mStateLock when recreating displays under the mode-transition lock
+- config: LineageOS 24.2
+- Updater: Switch to export_room_schema property
+- sdk: Kill Trust onboarding screen
+- gms: Ship the stock preinstalled-packages allowlist as a merge shard
+- Replace @hide doc tags added by the Lineage/Aurora layer with @Hide
+- SetupWizard: Enable R8 optimization
+- caimito: Update to CP4A.261205.008.B2
+- SystemUI: Fix QPR2 compile errors in the Aurora layer
+- SystemUI: Read the essential-notification check through AlertingAdapter
+- SettingsGoogle: QPR4 Updates
+- ThemePicker: Use QPR2's pack theme data and interactor
+- ThemePicker: Use materialColorOnSurface
+- ThemePicker: Return the clock sheet binding from bind()
+- ThemePicker: Hand the themes stub to ResourcesApkProviderImpl
+- stub: Drop the CP2A colors QPR2 now defines
+- SystemUIGoogle: CP4A Updates
+- SystemUI: Changes for SystemUIGoogle CP4A
+- Updated translations
+
+Build Date : 12/12/2026
+Source Changes
+- Launcher3: Allow widgets to have 1 row as minimum size
+- ClockDrawableWrapper: Set DISABLE_SECONDS to false
+- PopUpView: Properly configure wallpaper for vanilla and Gapps builds
+- Launcher3: Implement reverse-engineered google universal search
+- Launcher3: Control scroll view, make it smaller
+- Launcher3: Introduce reverse-engineered google SmartSpace
+- [feature] adding icon sizes customization
+- [bugfix] fixing stale grid count after density change
+- modules: Google partner modules
+- Launcher3: Introduce reverse-engineered GoogleFeed
+- Launcher3: Implement google hotseat qsb widget
+- Launcher3: Select as Contextual Search
+- Launcher3: Import NexusLauncher profles
+- Launcher3: Add icon pack support
+- Launcher3: Search bar bottom feature
+- Launcher3: Add navigation rail categories
+- Launcher3: File search result control and remove legacy search engine option
+- Launcher3: Move clear all button to bottom overview
+- Launcher3: Add Play Store and history results to universal search
+- Launcher3: Add illustrations and summaries to the settings categories
+- Launcher3: Memory overview
+- Launcher3: Recents navigation rail category
+- Launcher3: Navigation rail UI improvements
+- Launcher3: Aurora Home
+- Launcher3: Set custom icons from set custom pack
+- Launcher3: Integrate liquid glass theme style
+- IconLoader: Integrate liquid glass theme style
+- Launcher3: Import nexuslauncher gray scale icon map
+- Launcher3: Calendar and clock like date and time
+- Launcher3: Wallpaper scrolling pref
+- Launcher3: Add uninstall shortcurt
+- systemui: Add Liquid Glass plugin
+- systemui: IconProvider debug live clock and date
+- systemui: Liquid glass udfps icon, affordance and clock style settings
+- Launcher3: Theme the recents overview button with liquid glass enabled.
+- Launcher3: Implement google reverse recent wallpaper carousel
+- Launcher3: Options popup liquid glass
+- Launcher3: Search indexable fixes
+- iconloaderlib: Fix live calendar and clock dynamic icons
+- Launcher3: Support themed icons for suggested apps and recents task icons
+- iconloaderlib: Fix live dynamic clock icon loading and caching
+- Launcher3: Make CacheableShortcutCachingLogic null-safe for app freshness state
+- Launcher3: Drawer + Recents blur intensity
+- iconloaderlib: Fix icon not being themed on glass theme
+- Launcher3: Fix icon not being themed on glass theme
+- Launcher3: Fix search result sections and operate QS tiles
+- Launcher3: Offer private space and widgets as search result cards
+- Launcher3: Space search results out the way stock does
+- Launcher3: Show the work profile scheduler button
+- Launcher3: Ship under the stock launcher's application id
+- Launcher3: Enable the Pause app shortcut via Digital Wellbeing
+- Revert "Launcher3: Implement Hotseat QSB"
+- Revert "QuickStep: Google Feed integration"
+- Launcher3: Serve the customization API under the stock launcher's id
+- Launcher3: Add the AI icon theme
+- Launcher3: Add a monochrome icon effect
+- Launcher3: Theme the search bar under the Glass and Mono effects
+- Launcher3: Force-theme unsupported apps under the Glass and Mono effects
+- Launcher3: Drop the duplicate search keyboard preference
+- Launcher3: Add batch edit mode for the home screen
+- Launcher3: Set aosp dialer as default dialer
+- Launcher3: Fix taskbar crash with layout locked
+- Launcher3: Show the Google Camera icon for the Moto camera
+- liquidglasslib: Port ColorOS 17's glass material
+- liquidglasslib: Add ColorOS notification and dialog materials
+- liquidglasslib: Add ColorOS touch spotlight and glass switches
+- Launcher3: Add ColorOS icon shapes and follow the glass switches
+- liquidglasslib: Fall back where a software canvas refuses runtime shaders
+- liquidglasslib: Brighter touch light and press feedback
+- Launcher3: Theme the clock with its full AI icon when the dial is refused
+- Launcher3: Animate the clock hands over a generated clock icon
+- Launcher3: Add recents layout styles
+- Launcher3: Add app drawer layout styles
+- Launcher3: Add an option to hide the app drawer search bar
+- iconloaderlib: Draw finished icon artwork as-is
+- Launcher3: Fix icon pack rendering
+- Launcher3: Keep a scrolled-past card behind the centre one in recents layouts
+- Launcher3: Keep the applied wallpaper's carousel tile and check
+- Launcher3: Fix AI icons missing for the clock and unthemed apps
+- Launcher3: Stock-style search zero state with Google account history
+- Launcher3: Show entity titles, descriptions and photos on web suggestions
+- Launcher3: Fetch Google account history from the Google app like stock
+- Launcher3: Name app result sections and show web results sooner
+- Launcher3: Only show the search zero state while the search box is focused
+- Launcher3: Bow the arc scrubber rail towards the finger
+- Launcher3: Clock, favourites and floating search for the arc drawer
+- Launcher3: Live Quick Settings tiles and full-size app icons in search
+- Launcher3: Match the arc drawer to Niagara Launcher
+- Launcher3: Add ColorOS app transition springs
+- Launcher3: Add a customisable dock background
+- Launcher3: Frosted dock blur and centre the plate on the icons
+- Launcher3: Dock blur strength, and centre the plate on the real icons
+- Launcher3: Stop clamping the dock plate to the hotseat's top edge
+- Launcher3: Keep the dock plate whole through the home/drawer fade
+- Launcher3: Keep the dock plate whole through app launch and close
+- Launcher3: Home screen only mode (no app drawer)
+- Launcher3: Home screen only: open further new pages ourselves
+- Launcher3: Lift the workspace page dots clear of the dock plate
+- Launcher3: Blur only behind the long-press menu's cards, not the gaps
+- Launcher3: Home screen only: app pages and a floating search pill
+- Launcher3: Home screen only: close the gap of a removed app, fix the pill
+- Launcher3: Serve home screen styled icons for splash screens
+- Launcher3: Redraw glass icons when the system palette changes
+- Launcher3: Use a medium glass glyph tone when theme and wallpaper clash
+- Launcher3: Let the wallpaper scroll with depth effect on a separate lock wallpaper
+- Launcher3: Use dark text and status bar icons on mostly bright wallpapers
+- Launcher3: Let home screen labels follow the wallpaper again
+- Launcher3: Keep glass dock icons readable where theme and wallpaper clash
+- Launcher3: Move dialer icons to the chosen phone app
+- Launcher3: home's half of the OEM unlock transitions
+- Launcher3: Home screen only: pick the home layout, pages or the arc list
+- Launcher3: arc home: keep the dock hidden after apps, end search cleanly
+- Launcher3: new Aurora Home icon
+- Launcher3: Aurora Home icon in its themed look, at 86%
+- Launcher3: arc home: long-press menus and ways out of search
+- Launcher3: arc home: no pages in a home swipe, back gesture in search
+- Launcher3: arc home shows the favourites; the list comes with the rail
+- Launcher3: edit arc home's favourites in place
+- gms: Updates
+- Launcher3: Fix QPR2 API drift in the rebased Aurora layer
+- gms: Update extraction from blazer-cp4a.261205.008.b3
+- Launcher3: Drop the duplicate search_provider_title string
+
+Build Date : 11/12/2026
+Source Changes
+- devicesettings: Switch to platform_apis
+- generator: Adapt to Android 17 QPR2 Soong APIs
+- wiki: Correct soc property for AYN Odin 3/Odin3 Portal
+- config: Trim GMS product reserve to 64 MiB
+- config: Skip Etar and Glimpse on GMS builds
+- recovery: Only ask for the phone app when Google Dialer ships
+- aurora: switch rkp_cert_processor to the Mystic remote-signing daemon
+- Revert "caimito: Nuke mosey for now"
+- caiman: Update to CP4A.261205.008.b2
+- release: Bump aconfig flags extension to CP4A
+- release: Drop unknown fields from release_config_map.textproto
+- soong: Declare the kernel header environment variables
+- config: Disable packages not in cp4a
+- caiman: Drop prebuilt libprotobuf-cpp-*-6.33.5-absl20260526
+- extract_utils: update libprotobuf for CP4A
+- init: Build the no-domain-transition error with StrCat
+- core: Mark Lineage API additions with @Hide
+- recovery: Include <algorithm> where std algorithms are used
+- sepolicy: Exempt platform_app from the sysfs_batteryinfo neverallow
+- release: cp4a: Enable Launcher3 fixed QSB at bottom
+- Launcher3: Point All Apps search text color at framework colors
+- Launcher3: Drop display option attributes removed in QPR2
+- Use @Hide annotation for Lineage-added hidden APIs
+- RootWindowContainer: Import PowerManager for button brightness override
+- SettingsProvider: Use USER_SYSTEM for legacy lock pattern size
+- Launcher3: Implement focusSearchField in FloatingSearchInputView
+- Launcher3: Pass display orientation and cutout through DeviceProperties factory
+- Launcher3: Drop folder blur style from RecentsActivity
+- SystemUI: Import drawscope inset for circle battery attribution
+- SystemUI: Import UdfpsDisplayModeProvider from the udfps pod
+- SystemUI: Pass interactors to KeyguardSliceViewController in compose smartspace
+- SystemUI: Depend on lineage-sdk internal directly from SystemUI-core
+- SystemUI: Declare tuner dependencies directly on SystemUI-core
+- SystemUI: Reset clock format string on AM/PM style change
+- SystemUI: Pass DismissReceiver factory when registering VPN dialog dismissal
+- SystemUI: Convert ProfilesTile dialog to a SystemUIDialog delegate
+- volume_manager: Include <vector> in VolumeManager.h
+- NetworkPolicyManager: Drop @hide from module-lib firewall APIs
+- SystemUI: Depend on brightness_api from the udfps pod
+- zumapro: Sync framework compatibility matrix with CP4A
+- caimito: Drop prebuilt libprotobuf-cpp-*-6.33.5-absl20260526
+- Reapply "caimito: Enable debug features by default"
+- Revert "caiman: force ro.debuggable=0 on userdebug builds"
+
 Build Date : 08/12/2026
 Source Changes
 - SystemUI: unlock transitions: ColorOS stock timings
