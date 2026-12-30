@@ -1,27 +1,27 @@
 [
   {
-    "date": "2026-12-08",
-    "datetime": 1796731497,
+    "date": "2026-12-30",
+    "datetime": 1798642476,
     "device": "panther",
     "files": [
       {
-        "date": "2026-12-08",
-        "datetime": 1796731497,
-        "filename": "auroraOS-1.1-20261208-OFFICIAL-GMS-panther.zip",
-        "md5": "f7a3cc56cca6c865705414bea8509d77",
-        "os_patch_level": "2026-11-01",
+        "date": "2026-12-30",
+        "datetime": 1798642476,
+        "filename": "auroraOS-1.2-20261230-OFFICIAL-GMS-panther.zip",
+        "md5": "548a7643bb5f3e917aa502446aeeb6bf",
+        "os_patch_level": "2026-12-05",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4824:233043,payload.bin:4824:3803560853,payload_properties.txt:3803565735:156,apex_info.pb:2082:1744,care_map.pb:3873:904,metadata:69:675,metadata.pb:812:1222",
-        "sha256": "7d4343d68664be14e312e0e35ef7ea78188bd34f607250c7bf38892d8fdd577c",
-        "size": 3803569051,
+        "ota_property_files": "payload_metadata.bin:4728:57215,payload.bin:4728:3730768678,payload_properties.txt:3730773464:155,apex_info.pb:2066:1747,care_map.pb:3860:821,metadata:69:667,metadata.pb:804:1214",
+        "sha256": "15f26fb47e062a862c92f5ab2a78e2b8df02b4510938f8495d92e403ed6fcf97",
+        "size": 3730776779,
         "type": "package",
-        "url": "https://dl.auroraosp.fyi/panther/auroraOS-1.1-20261208-OFFICIAL-GMS-panther.zip"
+        "url": "https://dl.auroraosp.fyi/panther/auroraOS-1.2-20261230-OFFICIAL-GMS-panther.zip"
       }
     ],
     "is_incremental": false,
     "source_incremental": "",
     "type": "OFFICIAL",
-    "version": "1.1",
+    "version": "1.2",
     "maintainer": "Niv",
     "forum": "",
     "paypal": "",

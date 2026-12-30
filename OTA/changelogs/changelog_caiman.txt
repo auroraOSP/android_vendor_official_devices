@@ -1,4 +1,134 @@
 AuroraOS v1.2
+Build Date : 30/12/2026
+Source Changes
+- Dialer: Put a blurred card behind the dialpad on glass
+- Shell: Leave the icon out of the package update transaction
+- Dialer: Match the call screen's photo and bar icons to stock
+- DocumentsUI: Go back to the open window from the launcher
+- envsetup: Release the fastboot package with 'aurora rel'
+- Twelve: Find more of the missing artwork
+- Launcher3: Liquid Glass app drawer and dock
+
+Build Date : 29/12/2026
+Source Changes
+- SystemUI: Make the glass volume dialog clear, with an optional tint
+- AuroraHub: Add a glass tint slider for the volume dialog
+- Dialer: Clear glass with an optional tint
+- EdgeLauncher: Clear glass with an optional tint
+- Jelly: Block ads and pop-ups like uBlock Origin
+- SettingsGoogle: Bring back our about card changes
+- DocumentsUI: Rework the app after Files by Google
+
+Build Date : 28/12/2026
+Source Changes
+- addons: OEM system sound packs
+- iconpacks: OOS: Draw the cast icon as a plain vector
+- Dialer: Add calling cards and a Liquid Glass style
+- Dialer: Match Google Phone's look and calling animation
+- Support Google Contacts' calling cards and Lookup
+
+Build Date : 27/12/2026
+Source Changes
+- devices: Import the Google Pixel C (Linux 4.9) | 22.2
+- wiki: Add Retroid Pocket Duo
+- Update Chromium Webview to 159.0.8154.80
+- config: Remove OplusPen
+- Update Chromium Webview arm to 159.0.8154.80
+- Update Chromium Webview arm64 to 159.0.8154.80
+- Update Chromium Webview x86 to 159.0.8154.80
+- Update Chromium Webview x86_64 to 159.0.8154.80
+- wiki: roadstr: Add 3rd variant (XT2601-4)
+- ExactCalculator: Fix button labels wrapping on narrow screens
+- Updated to 10-Dec-2026 00:02 UTC
+- Updated to 10-Dec-2026 06:02 UTC
+- Promote caymanlm and winglm to 24.0
+- wiki: pdx257/pdx268: Add retail Japanese model numbers
+- Updated to 11-Dec-2026 00:02 UTC
+- Promote the Google ADT-2 to 24.0
+- Updated to 11-Dec-2026 06:02 UTC
+- Updated to 11-Dec-2026 12:02 UTC
+- Associate awkox to awkoo
+- Updated to 11-Dec-2026 17:39 UTC
+- wiki: templates: Add Xiaomi SM8150 firmware update templates
+- wiki: Add Xiaomi Mi 9T Pro / Redmi K20 Pro (raphael)
+- wiki: Add Xiaomi Mi 9 (cepheus)
+- wiki: Add Xiaomi Pad 5 (nabu)
+- wiki: Promote vayu to 24.0
+- wiki: Promote Xiaomi SM8350 to 24.0
+- config: Migrate RemoteButtons app
+- P26: Dual SIM instead of SD Card slot
+- wiki: sphynx: Correct maintainer name
+- P26: Correct more device info
+- wiki: Remove Changing screen resolution quirk for aura and nx616j
+- charter: Drop aptX requirement
+- Updated to 14-Dec-2026 00:02 UTC
+- device-support-requirements: Update copyright style
+- wiki: Add device submission expectations page
+- Updated to 15-Dec-2026 00:02 UTC
+- devices: Add Amazon Fire 7 (2022) | 24.0
+- devices: Add Amazon Fire HD 8 / HD 8 Plus (2020) | 24.0
+- Updated to 15-Dec-2026 18:01 UTC
+- config: Add Xiaomi KeyHandler
+- Updated to 16-Dec-2026 00:02 UTC
+- devices: beast: We use 5.15 kernel
+- RemoteButtons: Hide settings entry when remote is removed
+- wiki: Typo and grammer fixes
+- Aperture: Update SDK to 37
+- Aperture: Use MODE_BACKGROUND_ACTIVITY_START_ALLOW_ALWAYS on API 36+
+- Aperture: Update CameraX to 1.8.0-alpha01
+- Aperture: Update Gradle wrapper and AGP
+- RemoteButtons: Check a new remote once it is bonded
+- RemoteButtons: Open the button setup after pairing a remote
+- Updated to 17-Dec-2026 18:02 UTC
+- devices: remove IMS quirk from caymanlm/winglm
+- wiki: Add OPPO Find X
+- wiki: Add StudioKeys to Q25 maintainers list
+- apn: HK: Restore China Telecom Global APNs for MCC 454 MNC 31
+- apn: MO: Restore China Telecom APNs for MCC 455 MNC 02 and 07
+- wiki: Update keys list for 17 QPR2
+- Updated to 18-Dec-2026 18:02 UTC
+- wiki: Associate chandu078 to chandudyavanapelli
+- devices: Promote timelm to 24.0
+- devices: Remove IMS quirk from timelm
+- Updated aosp-minimal to 19-Dec-2026 00:03 UTC
+- wiki: Add Meizu SDM845 (m1882/m1892)
+- Updated to 19-Dec-2026 18:01 UTC
+- pages: submi{ssion,tting}: devrel-ext
+- Updated to 22-Dec-2026 00:02 UTC
+- Updated to 22-Dec-2026 06:02 UTC
+- RemoteButtons: Keep remotes while Bluetooth is off
+- Updated to 22-Dec-2026 12:05 UTC
+- wiki: Revive and promote ZTE Axon 7 to 22.2
+- wiki: Fill in this hole too
+- wiki: add info about adb under LineageOS Trust ("Deny USB connections")
+- Glimpse: Use fewer grid columns on narrow screens
+- RemoteButtons: Make BT pairing prompt conditional
+- Updated to 24-Dec-2026 00:02 UTC
+- Updated to 24-Dec-2026 12:02 UTC
+- tools-lineage: Add statically linked pigz
+- Updated to 25-Dec-2026 00:02 UTC
+- wiki: Add moto g8 (rav)
+- liquidglasslib: One adjustable look for all glass
+- SystemUI: Use the shared Liquid Glass look everywhere
+- AuroraHub: Sliders for the shared Liquid Glass look
+- EdgeLauncher: Use the shared Liquid Glass look
+- Launcher3: Apply the Liquid Glass icon sliders
+- Settings: Use the shared Liquid Glass look
+- ThemePicker: Sliders for Liquid Glass icons
+- SystemUI: Keep control center cells from going negative
+- AuroraHub: Tighten the Live Capsule screens
+- keylayout: Add RemoteB049 keys
+- base_vendor: Drop vendor_supplemental_security_patches.xml
+- wifi-display: Use MediaSurfaceType for the encoder surface
+- Launcher3: Put widgets on Liquid Glass
+- SettingsGoogle: Fix crash opening mobile network settings
+- SystemUI: Let the Liquid Glass volume panel follow the theme
+- envsetup: Get the GMS packages for 'aurora <device> gms'
+- AudioFX: Deleve stale translations
+- crowdin: Delete stale translations
+- Updated lineage-minimal to 27-Dec-2026 18:02 UTC
+- Updated translations
+
 Build Date : 25/12/2026
 Source Changes
 - aurora: Disable clock modernization

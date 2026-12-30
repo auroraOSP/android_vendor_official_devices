@@ -1,27 +1,27 @@
 [
   {
-    "date": "2026-12-08",
-    "datetime": 1796712282,
+    "date": "2026-12-30",
+    "datetime": 1798617169,
     "device": "tegu",
     "files": [
       {
-        "date": "2026-12-08",
-        "datetime": 1796712282,
-        "filename": "auroraOS-1.1-20261208-OFFICIAL-GMS-tegu.zip",
-        "md5": "66273c77865cece17cce9cd73896728d",
-        "os_patch_level": "2026-11-01",
+        "date": "2026-12-30",
+        "datetime": 1798617169,
+        "filename": "auroraOS-1.2-20261230-OFFICIAL-GMS-tegu.zip",
+        "md5": "b78aeeb1a4bd9114a795210bf9a02409",
+        "os_patch_level": "2026-12-05",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4631:230933,payload.bin:4631:3785570475,payload_properties.txt:3785575164:156,apex_info.pb:1992:1774,care_map.pb:3813:771,metadata:69:663,metadata.pb:800:1144",
-        "sha256": "4a948137a87a0c7c5d5e9878a0edb724b3f90e13ddd124127ac66996562dc6e8",
-        "size": 3785578480,
+        "ota_property_files": "payload_metadata.bin:4674:56735,payload.bin:4674:3700228332,payload_properties.txt:3700233064:155,apex_info.pb:2000:1777,care_map.pb:3824:803,metadata:69:658,metadata.pb:795:1157",
+        "sha256": "1e12ed8c2559c769261082c4518702d21846799ea1da8dfba321090669b0e1e8",
+        "size": 3700236379,
         "type": "package",
-        "url": "https://dl.auroraosp.fyi/tegu/auroraOS-1.1-20261208-OFFICIAL-GMS-tegu.zip"
+        "url": "https://dl.auroraosp.fyi/tegu/auroraOS-1.2-20261230-OFFICIAL-GMS-tegu.zip"
       }
     ],
     "is_incremental": false,
     "source_incremental": "",
     "type": "OFFICIAL",
-    "version": "1.1",
+    "version": "1.2",
     "maintainer": "Niv",
     "forum": "",
     "paypal": "",

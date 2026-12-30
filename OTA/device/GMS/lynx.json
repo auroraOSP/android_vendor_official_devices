@@ -1,27 +1,27 @@
 [
   {
-    "date": "2026-12-08",
-    "datetime": 1796734066,
+    "date": "2026-12-30",
+    "datetime": 1798672580,
     "device": "lynx",
     "files": [
       {
-        "date": "2026-12-08",
-        "datetime": 1796734066,
-        "filename": "auroraOS-1.1-20261208-OFFICIAL-GMS-lynx.zip",
-        "md5": "22f77d29a975d8afd1f614504ef74632",
-        "os_patch_level": "2026-11-01",
+        "date": "2026-12-30",
+        "datetime": 1798672580,
+        "filename": "auroraOS-1.2-20261230-OFFICIAL-GMS-lynx.zip",
+        "md5": "3b736e1351fcbd7f46003d4644988562",
+        "os_patch_level": "2026-12-05",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4742:232927,payload.bin:4742:3801064258,payload_properties.txt:3801069058:156,apex_info.pb:2016:1744,care_map.pb:3807:888,metadata:69:666,metadata.pb:803:1165",
-        "sha256": "4dea024b95fae96cb50bd8500bb69f82621b10f85843922b008ab9488255d288",
-        "size": 3801072374,
+        "ota_property_files": "payload_metadata.bin:4629:57159,payload.bin:4629:3731350396,payload_properties.txt:3731355083:155,apex_info.pb:2000:1747,care_map.pb:3794:788,metadata:69:658,metadata.pb:795:1157",
+        "sha256": "ab43e2f0e19df9ec57c54112736c19984302a23ccc3f560a696db1d4b4f5d598",
+        "size": 3731358398,
         "type": "package",
-        "url": "https://dl.auroraosp.fyi/lynx/auroraOS-1.1-20261208-OFFICIAL-GMS-lynx.zip"
+        "url": "https://dl.auroraosp.fyi/lynx/auroraOS-1.2-20261230-OFFICIAL-GMS-lynx.zip"
       }
     ],
     "is_incremental": false,
     "source_incremental": "",
     "type": "OFFICIAL",
-    "version": "1.1",
+    "version": "1.2",
     "maintainer": "Niv",
     "forum": "",
     "paypal": "",

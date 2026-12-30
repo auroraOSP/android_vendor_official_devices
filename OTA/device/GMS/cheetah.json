@@ -1,27 +1,27 @@
 [
   {
-    "date": "2026-12-08",
-    "datetime": 1796723846,
+    "date": "2026-12-30",
+    "datetime": 1798632511,
     "device": "cheetah",
     "files": [
       {
-        "date": "2026-12-08",
-        "datetime": 1796723846,
-        "filename": "auroraOS-1.1-20261208-OFFICIAL-GMS-cheetah.zip",
-        "md5": "8a03df9619d70cdffc388af4238076ec",
-        "os_patch_level": "2026-11-01",
+        "date": "2026-12-30",
+        "datetime": 1798632511,
+        "filename": "auroraOS-1.2-20261230-OFFICIAL-GMS-cheetah.zip",
+        "md5": "3b43782b299a09fcb3fc6607f540dbeb",
+        "os_patch_level": "2026-12-05",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4824:233266,payload.bin:4824:3806459644,payload_properties.txt:3806464526:156,apex_info.pb:2082:1744,care_map.pb:3873:904,metadata:69:675,metadata.pb:812:1222",
-        "sha256": "51df83b376fa9d9dd285c25c01a6491c1cfa7bf2d6cbda23d6c08f95738bd42d",
-        "size": 3806467842,
+        "ota_property_files": "payload_metadata.bin:4728:57269,payload.bin:4728:3731221976,payload_properties.txt:3731226762:155,apex_info.pb:2066:1747,care_map.pb:3860:821,metadata:69:667,metadata.pb:804:1214",
+        "sha256": "dd26fe2fef0431a35175c9702c1498777b4d6f5aa4c0a1c60137cbb74c0ab0c2",
+        "size": 3731230077,
         "type": "package",
-        "url": "https://dl.auroraosp.fyi/cheetah/auroraOS-1.1-20261208-OFFICIAL-GMS-cheetah.zip"
+        "url": "https://dl.auroraosp.fyi/cheetah/auroraOS-1.2-20261230-OFFICIAL-GMS-cheetah.zip"
       }
     ],
     "is_incremental": false,
     "source_incremental": "",
     "type": "OFFICIAL",
-    "version": "1.1",
+    "version": "1.2",
     "maintainer": "Niv",
     "forum": "",
     "paypal": "",

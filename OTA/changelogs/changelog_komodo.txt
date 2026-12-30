@@ -1,3 +1,317 @@
+AuroraOS v1.2
+Build Date : 30/12/2026
+Source Changes
+- Jelly: Block ads and pop-ups like uBlock Origin
+- SystemUI: Make the glass volume dialog clear, with an optional tint
+- AuroraHub: Add a glass tint slider for the volume dialog
+- Dialer: Clear glass with an optional tint
+- EdgeLauncher: Clear glass with an optional tint
+- SettingsGoogle: Bring back our about card changes
+- DocumentsUI: Rework the app after Files by Google
+- Dialer: Put a blurred card behind the dialpad on glass
+- Shell: Leave the icon out of the package update transaction
+- Dialer: Match the call screen's photo and bar icons to stock
+- DocumentsUI: Go back to the open window from the launcher
+- envsetup: Release the fastboot package with 'aurora rel'
+- Twelve: Find more of the missing artwork
+- Launcher3: Liquid Glass app drawer and dock
+
+Build Date : 28/12/2026
+Source Changes
+- Canvas: Opt in to ExperimentalMaterial3Api
+- storage: Switch to room_schema_dir property
+- Twelve: Switch to room_schema_dir property
+- Updater: Switch to export_room_schema property
+- devicesettings: Switch to platform_apis
+- generator: Adapt to Android 17 QPR2 Soong APIs
+- Launcher3: arc home: long-press menus and ways out of search
+- Launcher3: arc home: no pages in a home swipe, back gesture in search
+- Launcher3: arc home shows the favourites; the list comes with the rail
+- Launcher3: edit arc home's favourites in place
+- wiki: Correct soc property for AYN Odin 3/Odin3 Portal
+- config: Trim GMS product reserve to 64 MiB
+- config: Skip Etar and Glimpse on GMS builds
+- recovery: Only ask for the phone app when Google Dialer ships
+- SystemServer: let the Mystic daemon own rkp_cert_processor.service
+- aurora: switch rkp_cert_processor to the Mystic remote-signing daemon
+- wiki: roadstr: Add 3rd variant (XT2601-4)
+- ExactCalculator: Fix button labels wrapping on narrow screens
+- Revert "caimito: Nuke mosey for now"
+- release: Bump aconfig flags extension to CP4A
+- release: Drop unknown fields from release_config_map.textproto
+- soong: Declare the kernel header environment variables
+- Telecomm: Put WhatsApp calls in the call log
+- Updated to 10-Dec-2026 00:02 UTC
+- Updated to 10-Dec-2026 06:02 UTC
+- Promote caymanlm and winglm to 24.0
+- iconpacks: OOS: Draw the cast icon as a plain vector
+- extract_utils: update libprotobuf for CP4A
+- sdk: Kill Trust onboarding screen
+- LineageParts: Kill Trust onboarding screen
+- wiki: pdx257/pdx268: Add retail Japanese model numbers
+- SetupWizard: Allow tapping the card to toggle black theme
+- init: Build the no-domain-transition error with StrCat
+- core: Mark Lineage API additions with @Hide
+- Updated to 11-Dec-2026 00:02 UTC
+- recovery: Include <algorithm> where std algorithms are used
+- sepolicy: Exempt platform_app from the sysfs_batteryinfo neverallow
+- Promote the Google ADT-2 to 24.0
+- release: cp4a: Enable Launcher3 fixed QSB at bottom
+- Launcher3: Point All Apps search text color at framework colors
+- Launcher3: Drop display option attributes removed in QPR2
+- Use @Hide annotation for Lineage-added hidden APIs
+- RootWindowContainer: Import PowerManager for button brightness override
+- SettingsProvider: Use USER_SYSTEM for legacy lock pattern size
+- Launcher3: Implement focusSearchField in FloatingSearchInputView
+- Launcher3: Pass display orientation and cutout through DeviceProperties factory
+- Updated to 11-Dec-2026 06:02 UTC
+- Launcher3: Drop folder blur style from RecentsActivity
+- SystemUI: Import drawscope inset for circle battery attribution
+- SystemUI: Import UdfpsDisplayModeProvider from the udfps pod
+- SystemUI: Pass interactors to KeyguardSliceViewController in compose smartspace
+- SystemUI: Depend on lineage-sdk internal directly from SystemUI-core
+- SystemUI: Declare tuner dependencies directly on SystemUI-core
+- SystemUI: Reset clock format string on AM/PM style change
+- SystemUI: Pass DismissReceiver factory when registering VPN dialog dismissal
+- SystemUI: Convert ProfilesTile dialog to a SystemUIDialog delegate
+- volume_manager: Include <vector> in VolumeManager.h
+- NetworkPolicyManager: Drop @hide from module-lib firewall APIs
+- SystemUI: Depend on brightness_api from the udfps pod
+- Updated to 11-Dec-2026 12:02 UTC
+- Fix default reminder not being saved on event creation
+- Etar: ./gradlew generateBp + databinding regen
+- Associate awkox to awkoo
+- Updated to 11-Dec-2026 17:39 UTC
+- wiki: templates: Add Xiaomi SM8150 firmware update templates
+- wiki: Add Xiaomi Mi 9T Pro / Redmi K20 Pro (raphael)
+- wiki: Add Xiaomi Mi 9 (cepheus)
+- wiki: Add Xiaomi Pad 5 (nabu)
+- wiki: Promote vayu to 24.0
+- Launcher3: Fix QPR2 API drift in the rebased Aurora layer
+- Launcher3: Drop the duplicate search_provider_title string
+- Replace @hide doc tags added by the Lineage/Aurora layer with @Hide
+- SetupWizard: Enable R8 optimization
+- wiki: Promote Xiaomi SM8350 to 24.0
+- SystemUI: Fix QPR2 compile errors in the Aurora layer
+- SystemUI: Read the essential-notification check through AlertingAdapter
+- config: Migrate RemoteButtons app
+- SettingsGoogle: QPR4 Updates
+- ThemePicker: Use QPR2's pack theme data and interactor
+- ThemePicker: Use materialColorOnSurface
+- ThemePicker: Return the clock sheet binding from bind()
+- ThemePicker: Hand the themes stub to ResourcesApkProviderImpl
+- stub: Drop the CP2A colors QPR2 now defines
+- SystemUIGoogle: CP4A Updates
+- SystemUI: Changes for SystemUIGoogle CP4A
+- NetworkSecurityConfig: Don't require CT for the compute relay host
+- P26: Dual SIM instead of SD Card slot
+- wiki: sphynx: Correct maintainer name
+- P26: Correct more device info
+- wiki: Remove Changing screen resolution quirk for aura and nx616j
+- charter: Drop aptX requirement
+- Updated to 14-Dec-2026 00:02 UTC
+- libstdc++: make libstdc++_hdrs available to all images
+- frameworks: replace javadoc @hide with @Hide on local additions
+- SystemProperties: use @Hide on getPropertyOverride
+- SystemUI: adapt Aurora QS, Now cards and live updates to QPR2 APIs
+- SystemUI: anchor the island start space on the primary chip
+- Android.bp: set optimize for PlatformComposeCore dependency
+- DocumentsUI: Use isInternalStorage in place of isPhoneStorage
+- split-off! SettingsGoogle: Drop duplicate SpaSearchProvider declaration
+- SettingsGoogle: Drop duplicate SpaSearchProvider declaration
+- EdgeLauncher: Use enableBubbleAnything in place of enableCreateAnyBubble
+- preferences: Add PreferenceSurface so hosts can swap the row background
+- zumapro: Let Settings record the fingerprint screen protector
+- SettingsGoogle: Add the camera category to accessibility settings
+- zumapro: sepolicy: Sync vendor contexts with CP4A
+- dev: Teach the sepolicy and aconfig syncs about release updates
+- pixel: sync files from cp4a factory image
+- Dialer: Inline the hidden voicemail transcription constants
+- Dialer: Reach the transcription constant through NewCall
+- Dialer: Hoist the transcription constants to the query helper
+- localepicker: Port the setup wizard locale picker from CP4A
+- biometrics: Port the remaining CP4A enrollment changes
+- Restore CP4A behaviour lost in several controllers
+- bluetooth: Offer Pixel Troubleshooting from the pairing and device screens
+- fuelgauge: Restore CP4A behaviour in battery settings
+- Restore CP4A behaviour in Simple View, contextual cards and satellite SOS
+- update: Port the Software update page from CP4A
+- PackageManager: Key the package parser cache on the build time
+- Read the framework resources CP4A actually uses
+- Launcher3: Search through Pixel Search when it is installed
+- Link fingerprint-ext V3
+- interfaces: Bump fingerprint-ext to version 3
+- biometrics: Finish the Hare enrollment screens from CP4A
+- Launcher3: Skip the supplemental lookups when Pixel Search answers
+- bootanimation: Fit the animation space to the display instead of stretching
+- fuelgauge: Drop strings that Settings defines per product
+- fuelgauge: Read the two shared battery strings from Settings' R
+- Launcher3: Show Pixel Search's zero-state suggestions
+- power: Port the full CP4A thermal shutdown mode
+- statusbar: Match CP4A adaptive charging threading
+- columbus: Port the CP4A Quick Tap app launcher
+- power: Follow the charge limit setting into the HAL
+- dreamliner: Port the CP4A dream component migration
+- columbus: Report CHRE nanoapp events as in CP4A
+- keyguard: Request the pre-auth refresh rate through AuthController
+- setup: Register the platform-switch receiver as in CP4A
+- minmode: Port CP4A MinMode
+- Make Coversheet and cutout emulation their own startables as in CP4A
+- assist: Bring OpaLayout's home button behaviour up to CP4A
+- ambientmusic: Marquee long song titles as in CP4A
+- interfaces: Bump google_battery to version 5
+- device-support-requirements: Update copyright style
+- wiki: Add device submission expectations page
+- SettingsGoogle: Build against google_battery V5
+- SystemUIGoogle: Build against google_battery V5 and pixel-power-ext V2
+- SystemUIGoogle: Port CP4A battery event settings sources and time predictions
+- SystemUIGoogle: Port Extreme Charging from CP4A
+- SystemUIGoogle: Port CP4A Android Auto AOD suppression
+- Port CP4A notification summarization glow
+- Port CP4A Blueflax lock screen shortcut
+- Port CP4A ContextualCursorService
+- Port CP4A Kitt charging session to DockObserver
+- Port CP4A smartspace pager arrows and card background
+- bcsmartspace: Add resources for pager arrows and card background
+- aurora: switch cert_processor to the keybox (trickystore) path
+- Updated to 15-Dec-2026 00:02 UTC
+- Launcher3: Fix Pixel Search contacts, Gmail and Photos results
+- SystemUI: Keep the clock chip resources through resource shrinking
+- PlayIntegritySpoofService: let a fetched beta/canary print reach DroidGuard
+- devices: Add Amazon Fire 7 (2022) | 24.0
+- devices: Add Amazon Fire HD 8 / HD 8 Plus (2020) | 24.0
+- Updated to 15-Dec-2026 18:01 UTC
+- config: Add Xiaomi KeyHandler
+- zumapro: Update vintf from CP4A.261205.008.B2
+- caimito: Update properties from CP4A.261205.008.B2
+- Updated to 16-Dec-2026 00:02 UTC
+- zumapro: Update properties from CP4A.261205.008.B2
+- devices: beast: We use 5.15 kernel
+- RemoteButtons: Hide settings entry when remote is removed
+- wiki: Typo and grammer fixes
+- interfaces: Add face-ext, the Face HAL extension used for low light
+- Port CP4A face-auth low light and active illumination
+- interfaces: face-ext: Fix the version 1 hash
+- caimito: Set stock build number override
+- face-auth low light: Implement the versioned AIDL stub methods
+- interfaces: pearl: Add getRememberButtonLabel
+- Port CP4A Screenshot Remember and the energy effects library
+- Remove the dropped Elmyra stack
+- interfaces: Remove elmyra
+- TrickyStore: pass Play Integrity STRONG on Android 16
+- SystemServer: make the keybox post-processor the sole rkp_cert_processor host
+- sepolicy: confine the default keybox, drop the Droidfood cert-processor daemon
+- manifest: drop the DroidfoodAttestationFixer aurora fork
+- aurora: ship a default keybox, drop the Droidfood cert-processor daemon
+- Aperture: Update SDK to 37
+- Aperture: Use MODE_BACKGROUND_ACTIVITY_START_ALLOW_ALWAYS on API 36+
+- Aperture: Update CameraX to 1.8.0-alpha01
+- Aperture: Update Gradle wrapper and AGP
+- RemoteButtons: Check a new remote once it is bonded
+- RemoteButtons: Open the button setup after pairing a remote
+- Updated to 17-Dec-2026 18:02 UTC
+- zumapro: Update bootconfig/cmdline from CP4A.261205.008.B2
+- caimito: Update bootconfig from CP4A.261205.008.B2
+- zumapro: Update sepolicy from CP4A.261205.008.B2
+- caimito: Update sepolicy from CP4A.261205.008.B2
+- sepolicy: Update ignored policy for CP4A
+- zumapro: Update overlays from CP4A.261205.008.B2
+- caimito: Update overlays from CP4A.261205.008.B2
+- devices: remove IMS quirk from caymanlm/winglm
+- komodo: Update to CP4A.261205.008.B2
+- Launcher3: Give smartspace RemoteViews cards the workspace's dark text
+- liquidglasslib: Refracting lens and Control Center settings
+- SystemUI: Liquid glass Control Center, notification center and clock
+- ThemePicker: Offer the Glass clock style
+- UI features: Control Center style and glass notification center
+- TrickyStore: restore Conscrypt-usable EC keybox loading
+- PlayIntegrityFix: drop built-in Pixel 6a preset, seed shipped profile
+- AuroraHub: PIF Android-version selector and background refresh
+- aurora: ship default PIF profile and allow keybox/pif artifacts
+- wiki: Add OPPO Find X
+- SystemUI: iOS QS style sheets, glass notifications and swap backdrop
+- AuroraHub: Rename the Control Center QS style to iOS
+- AxSandbox: port app isolation + settings spoof from AxionOS
+- AuroraHub: add App Sandbox screen
+- PackageManager: keep listed components enabled against their owner
+- AxSandbox: use @Hide annotation instead of @hide doc tag
+- wiki: Add StudioKeys to Q25 maintainers list
+- apn: HK: Restore China Telecom Global APNs for MCC 454 MNC 31
+- apn: MO: Restore China Telecom APNs for MCC 455 MNC 02 and 07
+- wiki: Update keys list for 17 QPR2
+- Updated to 18-Dec-2026 18:02 UTC
+- wiki: Associate chandu078 to chandudyavanapelli
+- devices: Promote timelm to 24.0
+- devices: Remove IMS quirk from timelm
+- Updated aosp-minimal to 19-Dec-2026 00:03 UTC
+- SystemUI: Fix media sheet, backdrop and lens notification crashes
+- wiki: Add Meizu SDM845 (m1882/m1892)
+- Updated to 19-Dec-2026 18:01 UTC
+- Twelve: Use the platform Material instead of bundling our own
+- aurora: keep the OTA tools' scratch space off /tmp
+- Twelve: back up through cloud apps' document providers
+- SystemUI: Polish control center, glass notifications and dialog launch
+- SystemUI: One glass card per notification group, text by picture luminance
+- SystemUI: Control center pages and in-place edit mode
+- SystemUI: Now bar ongoing cards in the One UI style
+- AppsFilterBase: let hidden ROM apps be seen by apps they reach out to
+- Twelve: don't call a cloud backup done before the app uploads it
+- pages: submi{ssion,tting}: devrel-ext
+- envsetup: put OTA scratch space on the disk with the most room
+- Updated to 22-Dec-2026 00:02 UTC
+- liquidglasslib: Setting for the notification center's shortcuts
+- SystemUI: Control center sizing, paging and dialog launch fixes
+- AuroraHub: Switch for the notification center's flashlight and camera
+- Updater: Theme the banner with the system accent color
+- SystemUI: Fix control center sheet dialog launch and exit
+- SystemUI: Refracting iOS Liquid Glass everywhere
+- liquidglasslib: iOS Liquid Glass with real refraction
+- AuroraHub: Refract the page behind Liquid Glass
+- Launcher3: Bend the wallpaper under Liquid Glass icons
+- Settings: Refract the page behind Liquid Glass
+- Updated to 22-Dec-2026 06:02 UTC
+- RemoteButtons: Keep remotes while Bluetooth is off
+- Updated to 22-Dec-2026 12:05 UTC
+- wiki: Revive and promote ZTE Axon 7 to 22.2
+- wiki: Fill in this hole too
+- wiki: add info about adb under LineageOS Trust ("Deny USB connections")
+- Glimpse: Use fewer grid columns on narrow screens
+- RemoteButtons: Make BT pairing prompt conditional
+- Updated to 24-Dec-2026 00:02 UTC
+- Updated to 24-Dec-2026 12:02 UTC
+- tools-lineage: Add statically linked pigz
+- Updated to 25-Dec-2026 00:02 UTC
+- caimito: Fix black box in the SIM tray animation
+- custom_rom_hide: Fix busy loop when waiting on a hidden property
+- wiki: Add moto g8 (rav)
+- aurora: Disable clock modernization
+- aurora: V1.2 CP4A
+- liquidglasslib: One adjustable look for all glass
+- SystemUI: Use the shared Liquid Glass look everywhere
+- AuroraHub: Sliders for the shared Liquid Glass look
+- EdgeLauncher: Use the shared Liquid Glass look
+- Launcher3: Apply the Liquid Glass icon sliders
+- Settings: Use the shared Liquid Glass look
+- ThemePicker: Sliders for Liquid Glass icons
+- SystemUI: Keep control center cells from going negative
+- AuroraHub: Tighten the Live Capsule screens
+- komodo: Sync CP4A.261205.008.b2 with our changes
+- keylayout: Add RemoteB049 keys
+- komodo/tokay: cp4a.261205.008.b2 update
+- base_vendor: Drop vendor_supplemental_security_patches.xml
+- wifi-display: Use MediaSurfaceType for the encoder surface
+- Launcher3: Put widgets on Liquid Glass
+- SettingsGoogle: Fix crash opening mobile network settings
+- SystemUI: Let the Liquid Glass volume panel follow the theme
+- envsetup: Get the GMS packages for 'aurora <device> gms'
+- AudioFX: Deleve stale translations
+- crowdin: Delete stale translations
+- Updated lineage-minimal to 27-Dec-2026 18:02 UTC
+- Dialer: Add calling cards and a Liquid Glass style
+- Dialer: Match Google Phone's look and calling animation
+- Support Google Contacts' calling cards and Lookup
+- Updated translations
+
 AuroraOS v1.1
 Build Date : 08/12/2026
 Source Changes

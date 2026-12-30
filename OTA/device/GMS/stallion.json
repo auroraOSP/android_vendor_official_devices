@@ -1,27 +1,27 @@
 [
   {
-    "date": "2026-12-08",
-    "datetime": 1796714600,
+    "date": "2026-12-30",
+    "datetime": 1798619539,
     "device": "stallion",
     "files": [
       {
-        "date": "2026-12-08",
-        "datetime": 1796714600,
-        "filename": "auroraOS-1.1-20261208-OFFICIAL-GMS-stallion.zip",
-        "md5": "6a049c62393a8747a7fdc4be12a70f1c",
-        "os_patch_level": "2026-11-01",
+        "date": "2026-12-30",
+        "datetime": 1798619539,
+        "filename": "auroraOS-1.2-20261230-OFFICIAL-GMS-stallion.zip",
+        "md5": "5f2886fbd896ab3a5d8b0d5557f37aa1",
+        "os_patch_level": "2026-12-05",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4827:234154,payload.bin:4827:3871699571,payload_properties.txt:3871704456:156,apex_info.pb:2080:1774,care_map.pb:3901:879,metadata:69:675,metadata.pb:812:1220",
-        "sha256": "03958af4e0a2ed6c0b1324ebbb09e1775d50825aaf1e3266c376a1df2bcdf938",
-        "size": 3871707772,
+        "ota_property_files": "payload_metadata.bin:4789:57602,payload.bin:4789:3783707588,payload_properties.txt:3783712435:155,apex_info.pb:2088:1777,care_map.pb:3912:830,metadata:69:670,metadata.pb:807:1233",
+        "sha256": "ec42d01f8acd9b698101822e79e9aea6b69bc0a062b46beb5a8c629426abb079",
+        "size": 3783715750,
         "type": "package",
-        "url": "https://dl.auroraosp.fyi/stallion/auroraOS-1.1-20261208-OFFICIAL-GMS-stallion.zip"
+        "url": "https://dl.auroraosp.fyi/stallion/auroraOS-1.2-20261230-OFFICIAL-GMS-stallion.zip"
       }
     ],
     "is_incremental": false,
     "source_incremental": "",
     "type": "OFFICIAL",
-    "version": "1.1",
+    "version": "1.2",
     "maintainer": "Niv",
     "forum": "",
     "paypal": "",
